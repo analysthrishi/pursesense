@@ -31,9 +31,11 @@ cd frontend && npm ci && npm run build # static site in frontend/out
 A deploy that omits a parameter keeps the value the stack already has, so set
 `WindowFrom` and `WindowUntil` back explicitly before auction day.
 
+## YouTube API key
+Ingest reads it from the Secrets Manager secret named by the `YouTubeSecretName`
+parameter (default `pursesenseyoutubekey`), as a bare string or one-field JSON.
+
 ## Not done yet
-- **YouTube API key access** (`backend/common/secrets.py` and its permission in
-  `template.yaml`). Ingest cannot run until it is written.
 - Amplify connection to GitHub, then `DashboardOrigin` set to the Amplify URL.
 - Switching off the earlier collector (`collector_enabled = false` in the old Terraform)
   once PurseSense ingest is verified.

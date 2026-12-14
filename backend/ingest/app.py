@@ -163,12 +163,13 @@ def reading_order(videos):
 def refresh_counts(youtube, hot, comments):
     """Update likes and replies: a first read usually sees both near zero."""
     ids = list(hot)[:100]
-    if not ids:
-        return 0
-    data = youtube.get("commentThreads",
-                       {"part": "snippet", "id": ",".join(ids), "textFormat": "plainText"})
     updated = 0
-    for thread in data.get("items", []):
+    threads = []
+    for start in range(0, len(ids), 50):  # 50 ids is the most one request takes
+        data = youtube.get("commentThreads", {
+            "part": "snippet", "id": ",".join(ids[start:start + 50]), "textFormat": "plainText"})
+        threads += data.get("items", [])
+    for thread in threads:
         top = thread["snippet"]["topLevelComment"]
         for player_id in hot.get(top["id"], []):
             comments.update_item(
@@ -211,8 +212,11 @@ def handler(event, context):
         videos.put_item(Item=state)
 
     try:
-        summary["refreshed"] = refresh_counts(
-            youtube, items.get("__hot__", {}).get("comments", {}), comments)
+        try:
+            summary["refreshed"] = refresh_counts(
+                youtube, items.get("__hot__", {}).get("comments", {}), comments)
+        except YouTubeError as error:  # stale counts must not stop new comments
+            log.warning("counts not refreshed: %s", error)
         for video in reading_order(known.values()):
             if context and context.get_remaining_time_in_millis() < STOP_MS_LEFT:
                 summary["stopped"] = "Lambda time nearly up"

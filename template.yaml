@@ -18,6 +18,10 @@ Parameters:
     AllowedValues: [ENABLED, DISABLED]
     Default: DISABLED
     Description: Turns the 3-minute ingest schedule on or off
+  YouTubeSecretName:
+    Type: String
+    Default: pursesenseyoutubekey
+    Description: Secrets Manager secret holding the YouTube Data API key
   ChannelIds:
     Type: String
     Default: >-
@@ -120,8 +124,13 @@ Resources:
         Variables:
           AGGREGATE_FUNCTION: !Ref AggregateFunction
           CHANNEL_IDS: !Ref ChannelIds
-      # TODO: add read access to the YouTube API key secret (common/secrets.py)
+          YOUTUBE_SECRET_ID: !Ref YouTubeSecretName
       Policies:
+        - Statement:
+            - Effect: Allow
+              Action: secretsmanager:GetSecretValue
+              # ?????? matches the suffix Secrets Manager adds to the ARN
+              Resource: !Sub arn:${AWS::Partition}:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:${YouTubeSecretName}-??????
         - DynamoDBCrudPolicy: {TableName: !Ref CommentsTable}
         - DynamoDBCrudPolicy: {TableName: !Ref VideosTable}
         - DynamoDBReadPolicy: {TableName: !Ref PlayersTable}
