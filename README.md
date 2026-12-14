@@ -7,7 +7,7 @@ Live YouTube fan consensus on IPL 2027 auction targets. The product rules are in
 |---|---|
 | `backend/` | Python 3.12 Lambdas: `ingest` (every 3 min), `aggregate`, `api` |
 | `template.yaml` | AWS SAM stack `pursesense` in eu-west-2 |
-| `frontend/` | Next.js static site, hosted on AWS Amplify |
+| `frontend/` | Next.js static site, hosted on AWS Amplify Gen 3 (`frontend/amplify.jsonc`; a push to `main` deploys) |
 | `data/` | Seed players and franchises (compiled from news reports, verify before use) |
 | `scripts/` | `seed.py`, `import_old_comments.py`, `phase.py`, `eval_labels.py` |
 
@@ -36,7 +36,7 @@ Ingest reads it from the Secrets Manager secret named by the `YouTubeSecretName`
 parameter (default `pursesenseyoutubekey`), as a bare string or one-field JSON.
 
 ## Not done yet
-- Amplify connection to GitHub, then `DashboardOrigin` set to the Amplify URL.
+- `DashboardOrigin` set to the Amplify URL.
 - Switching off the earlier collector (`collector_enabled = false` in the old Terraform)
   once PurseSense ingest is verified.
 

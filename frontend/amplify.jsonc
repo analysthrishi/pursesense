@@ -1,0 +1,9 @@
+// Amplify Gen 3 build settings. The app's root directory is set to frontend/.
+{
+  "name": "pursesense",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "out" // Next.js static export
+  }
+}
