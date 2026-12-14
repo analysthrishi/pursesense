@@ -26,7 +26,7 @@ cd frontend && npm ci && npm run build # static site in frontend/out
 |---|---|---|
 | `WindowFrom` / `WindowUntil` | defaults (09:00 to 24:00 IST, 16 Dec) | `2026-12-01T00:00:00Z` / `2026-12-16T00:00:00Z` |
 | `IngestState` | `ENABLED` | `DISABLED` |
-| `DashboardOrigin` | the Amplify URL | `http://localhost:3000` |
+| `DashboardOrigin` | `https://pursesense.amplify.app` | the same (`http://localhost:3000` for local work) |
 
 A deploy that omits a parameter keeps the value the stack already has, so set
 `WindowFrom` and `WindowUntil` back explicitly before auction day.
@@ -36,7 +36,6 @@ Ingest reads it from the Secrets Manager secret named by the `YouTubeSecretName`
 parameter (default `pursesenseyoutubekey`), as a bare string or one-field JSON.
 
 ## Not done yet
-- `DashboardOrigin` set to the Amplify URL.
 - Switching off the earlier collector (`collector_enabled = false` in the old Terraform)
   once PurseSense ingest is verified.
 
