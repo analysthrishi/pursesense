@@ -1,0 +1,212 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: PurseSense - IPL 2027 auction fan consensus dashboard
+
+Parameters:
+  DashboardOrigin:
+    Type: String
+    Default: http://localhost:3000
+    Description: Web address allowed to call the API (the Amplify URL once it exists)
+  WindowFrom:
+    Type: String
+    Default: '2026-12-16T03:30:00Z'
+  WindowUntil:
+    Type: String
+    Default: '2026-12-16T18:30:00Z'
+  IngestState:
+    Type: String
+    AllowedValues: [ENABLED, DISABLED]
+    Default: DISABLED
+    Description: Turns the 3-minute ingest schedule on or off
+  ChannelIds:
+    Type: String
+    Default: >-
+      UCEzB47eM-HZu04f4mB2nycg,UCp10aBPqcOeBbEg7d_K9SBw,UCkpgyRmcNy-aZFLUkKkWK4w,UCvRa1LWA_-aARq1AQMC4AyA,UCCq1xDJMBRF61kiOgU90_kw,UCl23mvQ3321L7zO6JyzhVmg,UCCBe9iIoN9Ar-Elluxca-Xw,UC-mi8xUqL43BMlhvJbAf-Ew,UC2J_VKrAzOEJuQvFFtj3KUw,UCScgEv0U9Wcnk24KfAzGTXg,UCmqfX0S3x0I3uwLkPdpX03w,UCujuVKmt_utAQZJghxlRMIQ,UCSRQXk5yErn4e14vN76upOw,UCQYRGzYaVa7aWd8TsbjdJ6Q,UCYbge2419-UBBDyv6frJ3jA
+
+Globals:
+  Function:
+    Runtime: python3.12
+    Architectures: [arm64]
+    CodeUri: backend/
+    Environment:
+      Variables:
+        FRANCHISES_TABLE: !Ref FranchisesTable
+        PLAYERS_TABLE: !Ref PlayersTable
+        COMMENTS_TABLE: !Ref CommentsTable
+        SNAPSHOTS_TABLE: !Ref SnapshotsTable
+        VIDEOS_TABLE: !Ref VideosTable
+        VIEWS_TABLE: !Ref ViewsTable
+        WINDOW_FROM: !Ref WindowFrom
+        WINDOW_UNTIL: !Ref WindowUntil
+
+Resources:
+  FranchisesTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: pursesense-franchises
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions: [{AttributeName: team_code, AttributeType: S}]
+      KeySchema: [{AttributeName: team_code, KeyType: HASH}]
+
+  PlayersTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: pursesense-players
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions: [{AttributeName: player_id, AttributeType: S}]
+      KeySchema: [{AttributeName: player_id, KeyType: HASH}]
+
+  CommentsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: pursesense-comments
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - {AttributeName: comment_id, AttributeType: S}
+        - {AttributeName: player_id, AttributeType: S}
+      KeySchema:
+        - {AttributeName: comment_id, KeyType: HASH}
+        - {AttributeName: player_id, KeyType: RANGE}
+      TimeToLiveSpecification: {AttributeName: ttl, Enabled: true}
+
+  SnapshotsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: pursesense-snapshots
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - {AttributeName: series, AttributeType: S}
+        - {AttributeName: timestamp, AttributeType: S}
+      KeySchema:
+        - {AttributeName: series, KeyType: HASH}
+        - {AttributeName: timestamp, KeyType: RANGE}
+
+  VideosTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: pursesense-videos
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions: [{AttributeName: video_id, AttributeType: S}]
+      KeySchema: [{AttributeName: video_id, KeyType: HASH}]
+
+  ViewsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: pursesense-views
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions: [{AttributeName: view_id, AttributeType: S}]
+      KeySchema: [{AttributeName: view_id, KeyType: HASH}]
+
+  IngestLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties: {LogGroupName: /aws/lambda/pursesense-ingest, RetentionInDays: 14}
+  AggregateLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties: {LogGroupName: /aws/lambda/pursesense-aggregate, RetentionInDays: 14}
+  ApiLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties: {LogGroupName: /aws/lambda/pursesense-api, RetentionInDays: 14}
+
+  IngestFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: pursesense-ingest
+      Handler: ingest.app.handler
+      MemorySize: 512
+      Timeout: 150  # shorter than the schedule, so runs do not overlap
+      LoggingConfig: {LogGroup: !Ref IngestLogGroup}
+      EventInvokeConfig: {MaximumRetryAttempts: 0}
+      Environment:
+        Variables:
+          AGGREGATE_FUNCTION: !Ref AggregateFunction
+          CHANNEL_IDS: !Ref ChannelIds
+      # TODO: add read access to the YouTube API key secret (common/secrets.py)
+      Policies:
+        - DynamoDBCrudPolicy: {TableName: !Ref CommentsTable}
+        - DynamoDBCrudPolicy: {TableName: !Ref VideosTable}
+        - DynamoDBReadPolicy: {TableName: !Ref PlayersTable}
+        - LambdaInvokePolicy: {FunctionName: !Ref AggregateFunction}
+      Events:
+        Every3Minutes:
+          Type: ScheduleV2
+          Properties:
+            ScheduleExpression: rate(3 minutes)
+            State: !Ref IngestState
+            RetryPolicy: {MaximumRetryAttempts: 0}
+
+  AggregateFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: pursesense-aggregate
+      Handler: aggregate.app.handler
+      MemorySize: 1024
+      Timeout: 120
+      LoggingConfig: {LogGroup: !Ref AggregateLogGroup}
+      Policies:
+        - DynamoDBReadPolicy: {TableName: !Ref PlayersTable}
+        - DynamoDBReadPolicy: {TableName: !Ref CommentsTable}
+        - DynamoDBCrudPolicy: {TableName: !Ref VideosTable}
+        - DynamoDBWritePolicy: {TableName: !Ref ViewsTable}
+        - DynamoDBWritePolicy: {TableName: !Ref SnapshotsTable}
+
+  HttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      CorsConfiguration:
+        AllowOrigins: [!Ref DashboardOrigin]
+        AllowMethods: [GET]
+      DefaultRouteSettings:
+        ThrottlingRateLimit: 20
+        ThrottlingBurstLimit: 40
+
+  ApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: pursesense-api
+      Handler: api.app.handler
+      MemorySize: 512
+      Timeout: 10
+      LoggingConfig: {LogGroup: !Ref ApiLogGroup}
+      Policies:
+        - DynamoDBReadPolicy: {TableName: !Ref ViewsTable}
+        - DynamoDBReadPolicy: {TableName: !Ref PlayersTable}
+        - DynamoDBReadPolicy: {TableName: !Ref FranchisesTable}
+      Events:
+        Dashboard:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: GET, Path: /dashboard}
+        Squads:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: GET, Path: /squads}
+
+  IngestErrorsAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmDescription: PurseSense ingest is failing
+      Namespace: AWS/Lambda
+      MetricName: Errors
+      Dimensions: [{Name: FunctionName, Value: !Ref IngestFunction}]
+      Statistic: Sum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+
+  AggregateErrorsAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmDescription: PurseSense aggregation is failing
+      Namespace: AWS/Lambda
+      MetricName: Errors
+      Dimensions: [{Name: FunctionName, Value: !Ref AggregateFunction}]
+      Statistic: Sum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+
+Outputs:
+  ApiUrl:
+    Value: !Sub https://${HttpApi}.execute-api.${AWS::Region}.amazonaws.com

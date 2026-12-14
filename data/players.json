@@ -1,0 +1,4380 @@
+[
+ {
+  "player_id": "sanju-samson",
+  "name": "Sanju Samson",
+  "role": "",
+  "aliases": [
+   "s samson",
+   "samson",
+   "sanju"
+  ],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "ruturaj-gaikwad",
+  "name": "Ruturaj Gaikwad",
+  "role": "",
+  "aliases": [
+   "gaikwad",
+   "rutu",
+   "ruturaj"
+  ],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "ayush-mhatre",
+  "name": "Ayush Mhatre",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "dewald-brevis",
+  "name": "Dewald Brevis",
+  "role": "",
+  "aliases": [
+   "brevis"
+  ],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "urvil-patel",
+  "name": "Urvil Patel",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "kartik-sharma",
+  "name": "Kartik Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "sarfaraz-khan",
+  "name": "Sarfaraz Khan",
+  "role": "",
+  "aliases": [
+   "sarfaraz",
+   "sarfarz"
+  ],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "anshul-kamboj",
+  "name": "Anshul Kamboj",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "gurjapneet-singh",
+  "name": "Gurjapneet Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "mukesh-choudhary",
+  "name": "Mukesh Choudhary",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "noor-ahmad",
+  "name": "Noor Ahmad",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "rahul-chahar",
+  "name": "Rahul Chahar",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "jamie-overton",
+  "name": "Jamie Overton",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "ramakrishna-ghosh",
+  "name": "Ramakrishna Ghosh",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "shivam-dube",
+  "name": "Shivam Dube",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "shreyas-gopal",
+  "name": "Shreyas Gopal",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "akeal-hosein",
+  "name": "Akeal Hosein",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Retained"
+ },
+ {
+  "player_id": "rohit-sharma",
+  "name": "Rohit Sharma",
+  "role": "",
+  "aliases": [
+   "rohit"
+  ],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "ryan-rickelton",
+  "name": "Ryan Rickelton",
+  "role": "",
+  "aliases": [],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "sherfane-rutherford",
+  "name": "Sherfane Rutherford",
+  "role": "",
+  "aliases": [
+   "rutherford"
+  ],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "suryakumar-yadav",
+  "name": "Suryakumar Yadav",
+  "role": "",
+  "aliases": [
+   "surya"
+  ],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "tilak-varma",
+  "name": "Tilak Varma",
+  "role": "",
+  "aliases": [
+   "tilak",
+   "tilak verma"
+  ],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "quinton-de-kock",
+  "name": "Quinton de Kock",
+  "role": "",
+  "aliases": [
+   "de kock"
+  ],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "ashwani-kumar",
+  "name": "Ashwani Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "jasprit-bumrah",
+  "name": "Jasprit Bumrah",
+  "role": "",
+  "aliases": [
+   "bumrah"
+  ],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "raghu-sharma",
+  "name": "Raghu Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "shardul-thakur",
+  "name": "Shardul Thakur",
+  "role": "",
+  "aliases": [],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "corbin-bosch",
+  "name": "Corbin Bosch",
+  "role": "",
+  "aliases": [],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "mitchell-santner",
+  "name": "Mitchell Santner",
+  "role": "",
+  "aliases": [],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "naman-dhir",
+  "name": "Naman Dhir",
+  "role": "",
+  "aliases": [],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "raj-bawa",
+  "name": "Raj Bawa",
+  "role": "",
+  "aliases": [],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "will-jacks",
+  "name": "Will Jacks",
+  "role": "",
+  "aliases": [],
+  "team_code": "MI",
+  "status": "Retained"
+ },
+ {
+  "player_id": "devdutt-padikkal",
+  "name": "Devdutt Padikkal",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "jitesh-sharma",
+  "name": "Jitesh Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "phil-salt",
+  "name": "Phil Salt",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "rajat-patidar",
+  "name": "Rajat Patidar",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "tim-david",
+  "name": "Tim David",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "virat-kohli",
+  "name": "Virat Kohli",
+  "role": "",
+  "aliases": [
+   "kohli",
+   "virat"
+  ],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "jordan-cox",
+  "name": "Jordan Cox",
+  "role": "",
+  "aliases": [
+   "cox"
+  ],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "abhinandan-singh",
+  "name": "Abhinandan Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "bhuvneshwar-kumar",
+  "name": "Bhuvneshwar Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "josh-hazlewood",
+  "name": "Josh Hazlewood",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "nuwan-thushara",
+  "name": "Nuwan Thushara",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "rasikh-dar",
+  "name": "Rasikh Dar",
+  "role": "",
+  "aliases": [
+   "Rasikh Salam",
+   "rasik dar salam"
+  ],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "suyash-sharma",
+  "name": "Suyash Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "yash-dayal",
+  "name": "Yash Dayal",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "jacob-duffy",
+  "name": "Jacob Duffy",
+  "role": "",
+  "aliases": [
+   "duffy"
+  ],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "vicky-ostwal",
+  "name": "Vicky Ostwal",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "krunal-pandya",
+  "name": "Krunal Pandya",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "romario-shepherd",
+  "name": "Romario Shepherd",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "venkatesh-iyer",
+  "name": "Venkatesh Iyer",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "kanishk-chouhan",
+  "name": "Kanishk Chouhan",
+  "role": "",
+  "aliases": [],
+  "team_code": "RCB",
+  "status": "Retained"
+ },
+ {
+  "player_id": "angkrish-raghuvanshi",
+  "name": "Angkrish Raghuvanshi",
+  "role": "",
+  "aliases": [
+   "angakrish raghuvanshi",
+   "raghuvanshi"
+  ],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "manish-pandey",
+  "name": "Manish Pandey",
+  "role": "",
+  "aliases": [],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "rinku-singh",
+  "name": "Rinku Singh",
+  "role": "",
+  "aliases": [
+   "rinku"
+  ],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "rovman-powell",
+  "name": "Rovman Powell",
+  "role": "",
+  "aliases": [],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "finn-allen",
+  "name": "Finn Allen",
+  "role": "",
+  "aliases": [
+   "f allen"
+  ],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "tim-seifert",
+  "name": "Tim Seifert",
+  "role": "",
+  "aliases": [],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "harshit-rana",
+  "name": "Harshit Rana",
+  "role": "",
+  "aliases": [],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "vaibhav-arora",
+  "name": "Vaibhav Arora",
+  "role": "",
+  "aliases": [],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "varun-chakaravarthy",
+  "name": "Varun Chakaravarthy",
+  "role": "",
+  "aliases": [
+   "chakravarthy"
+  ],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "kartik-tyagi",
+  "name": "Kartik Tyagi",
+  "role": "",
+  "aliases": [],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "prashant-solanki",
+  "name": "Prashant Solanki",
+  "role": "",
+  "aliases": [],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "anukul-roy",
+  "name": "Anukul Roy",
+  "role": "",
+  "aliases": [],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "ramandeep-singh",
+  "name": "Ramandeep Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "sunil-narine",
+  "name": "Sunil Narine",
+  "role": "",
+  "aliases": [
+   "narine"
+  ],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "cameron-green",
+  "name": "Cameron Green",
+  "role": "",
+  "aliases": [
+   "cam green"
+  ],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "sarthak-ranjan",
+  "name": "Sarthak Ranjan",
+  "role": "",
+  "aliases": [],
+  "team_code": "KKR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "aniket-verma",
+  "name": "Aniket Verma",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "heinrich-klaasen",
+  "name": "Heinrich Klaasen",
+  "role": "",
+  "aliases": [
+   "klaasen",
+   "klassen"
+  ],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "ishan-kishan",
+  "name": "Ishan Kishan",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "smaran-ravichandran",
+  "name": "Smaran Ravichandran",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "salil-arora",
+  "name": "Salil Arora",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "brydon-carse",
+  "name": "Brydon Carse",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "eshan-malinga",
+  "name": "Eshan Malinga",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "pat-cummins",
+  "name": "Pat Cummins",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "sakib-hussain",
+  "name": "Sakib Hussain",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "praful-hinge",
+  "name": "Praful Hinge",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "abhishek-sharma",
+  "name": "Abhishek Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "harsh-dubey",
+  "name": "Harsh Dubey",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "nitish-kumar-reddy",
+  "name": "Nitish Kumar Reddy",
+  "role": "",
+  "aliases": [
+   "nkr reddy"
+  ],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "shivang-kumar",
+  "name": "Shivang Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "krains-fuletra",
+  "name": "Krains Fuletra",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Retained"
+ },
+ {
+  "player_id": "dhruv-jurel",
+  "name": "Dhruv Jurel",
+  "role": "",
+  "aliases": [],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "lhuan-dre-pretorius",
+  "name": "Lhuan-dre Pretorius",
+  "role": "",
+  "aliases": [],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "shubham-dubey",
+  "name": "Shubham Dubey",
+  "role": "",
+  "aliases": [],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "vaibhav-sooryavanshi",
+  "name": "Vaibhav Sooryavanshi",
+  "role": "",
+  "aliases": [
+   "sooryavanshi",
+   "vaibhav suryavanshi"
+  ],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "aman-rao",
+  "name": "Aman Rao",
+  "role": "",
+  "aliases": [],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "jofra-archer",
+  "name": "Jofra Archer",
+  "role": "",
+  "aliases": [
+   "jofra"
+  ],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "nandre-burger",
+  "name": "Nandre Burger",
+  "role": "",
+  "aliases": [],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "sandeep-sharma",
+  "name": "Sandeep Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "ravi-bishnoi",
+  "name": "Ravi Bishnoi",
+  "role": "",
+  "aliases": [
+   "bishnoi"
+  ],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "sushant-mishra",
+  "name": "Sushant Mishra",
+  "role": "",
+  "aliases": [],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "yash-raj-punja",
+  "name": "Yash Raj Punja",
+  "role": "",
+  "aliases": [],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "brijesh-sharma",
+  "name": "Brijesh Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "donovan-ferreira",
+  "name": "Donovan Ferreira",
+  "role": "",
+  "aliases": [],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "ravindra-jadeja",
+  "name": "Ravindra Jadeja",
+  "role": "",
+  "aliases": [
+   "jaddu",
+   "jadeja"
+  ],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "riyan-parag",
+  "name": "Riyan Parag",
+  "role": "",
+  "aliases": [],
+  "team_code": "RR",
+  "status": "Retained"
+ },
+ {
+  "player_id": "ashutosh-sharma",
+  "name": "Ashutosh Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "DC",
+  "status": "Retained"
+ },
+ {
+  "player_id": "kl-rahul",
+  "name": "KL Rahul",
+  "role": "",
+  "aliases": [],
+  "team_code": "DC",
+  "status": "Retained"
+ },
+ {
+  "player_id": "sameer-rizvi",
+  "name": "Sameer Rizvi",
+  "role": "",
+  "aliases": [],
+  "team_code": "DC",
+  "status": "Retained"
+ },
+ {
+  "player_id": "tristan-stubbs",
+  "name": "Tristan Stubbs",
+  "role": "",
+  "aliases": [],
+  "team_code": "DC",
+  "status": "Retained"
+ },
+ {
+  "player_id": "david-miller",
+  "name": "David Miller",
+  "role": "",
+  "aliases": [],
+  "team_code": "DC",
+  "status": "Retained"
+ },
+ {
+  "player_id": "prithvi-shaw",
+  "name": "Prithvi Shaw",
+  "role": "",
+  "aliases": [],
+  "team_code": "DC",
+  "status": "Retained"
+ },
+ {
+  "player_id": "mukesh-kumar",
+  "name": "Mukesh Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "DC",
+  "status": "Retained"
+ },
+ {
+  "player_id": "tripurana-vijay",
+  "name": "Tripurana Vijay",
+  "role": "",
+  "aliases": [],
+  "team_code": "DC",
+  "status": "Retained"
+ },
+ {
+  "player_id": "auqib-nabi",
+  "name": "Auqib Nabi",
+  "role": "",
+  "aliases": [],
+  "team_code": "DC",
+  "status": "Retained"
+ },
+ {
+  "player_id": "axar-patel",
+  "name": "Axar Patel",
+  "role": "",
+  "aliases": [],
+  "team_code": "DC",
+  "status": "Retained"
+ },
+ {
+  "player_id": "madhav-tiwari",
+  "name": "Madhav Tiwari",
+  "role": "",
+  "aliases": [],
+  "team_code": "DC",
+  "status": "Retained"
+ },
+ {
+  "player_id": "vipraj-nigam",
+  "name": "Vipraj Nigam",
+  "role": "",
+  "aliases": [],
+  "team_code": "DC",
+  "status": "Retained"
+ },
+ {
+  "player_id": "harnoor-singh-pannu",
+  "name": "Harnoor Singh Pannu",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "prabhsimran-singh",
+  "name": "Prabhsimran Singh",
+  "role": "",
+  "aliases": [
+   "prabhsimran"
+  ],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "priyansh-arya",
+  "name": "Priyansh Arya",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "shashank-singh",
+  "name": "Shashank Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "shreyas-iyer",
+  "name": "Shreyas Iyer",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "vishnu-vinod",
+  "name": "Vishnu Vinod",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "vyshak-vijaykumar",
+  "name": "Vyshak Vijaykumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "xavier-bartlett",
+  "name": "Xavier Bartlett",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "yash-thakur",
+  "name": "Yash Thakur",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "yuzvendra-chahal",
+  "name": "Yuzvendra Chahal",
+  "role": "",
+  "aliases": [
+   "chahal"
+  ],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "ben-dwarshuis",
+  "name": "Ben Dwarshuis",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "azmatullah-omarzai",
+  "name": "Azmatullah Omarzai",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "harpreet-brar",
+  "name": "Harpreet Brar",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "marco-jansen",
+  "name": "Marco Jansen",
+  "role": "",
+  "aliases": [
+   "jansen"
+  ],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "marcus-stoinis",
+  "name": "Marcus Stoinis",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "musheer-khan",
+  "name": "Musheer Khan",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "suryansh-shedge",
+  "name": "Suryansh Shedge",
+  "role": "",
+  "aliases": [],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "cooper-connolly",
+  "name": "Cooper Connolly",
+  "role": "",
+  "aliases": [
+   "connolly"
+  ],
+  "team_code": "PBKS",
+  "status": "Retained"
+ },
+ {
+  "player_id": "anuj-rawat",
+  "name": "Anuj Rawat",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "jos-buttler",
+  "name": "Jos Buttler",
+  "role": "",
+  "aliases": [
+   "butler",
+   "buttler"
+  ],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "kumar-kushagra",
+  "name": "Kumar Kushagra",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "sai-sudharsan",
+  "name": "Sai Sudharsan",
+  "role": "",
+  "aliases": [
+   "sai sudarshan"
+  ],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "shubman-gill",
+  "name": "Shubman Gill",
+  "role": "",
+  "aliases": [
+   "gill"
+  ],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "tom-banton",
+  "name": "Tom Banton",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "gurnoor-brar",
+  "name": "Gurnoor Brar",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "kagiso-rabada",
+  "name": "Kagiso Rabada",
+  "role": "",
+  "aliases": [
+   "rabada"
+  ],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "mohammed-siraj",
+  "name": "Mohammed Siraj",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "arshad-khan",
+  "name": "Arshad Khan",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "prasidh-krishna",
+  "name": "Prasidh Krishna",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "r-sai-kishore",
+  "name": "R. Sai Kishore",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "rashid-khan",
+  "name": "Rashid Khan",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "ashok-sharma",
+  "name": "Ashok Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "prithvi-raj-yarra",
+  "name": "Prithvi Raj Yarra",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "glenn-phillips",
+  "name": "Glenn Phillips",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "jayant-yadav",
+  "name": "Jayant Yadav",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "manav-suthar",
+  "name": "Manav Suthar",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "nishant-sindhu",
+  "name": "Nishant Sindhu",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "rahul-tewatia",
+  "name": "Rahul Tewatia",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "washington-sundar",
+  "name": "Washington Sundar",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "jason-holder",
+  "name": "Jason Holder",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Retained"
+ },
+ {
+  "player_id": "abdul-samad",
+  "name": "Abdul Samad",
+  "role": "",
+  "aliases": [],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "nicholas-pooran",
+  "name": "Nicholas Pooran",
+  "role": "",
+  "aliases": [
+   "pooran"
+  ],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "mukul-choudhary",
+  "name": "Mukul Choudhary",
+  "role": "",
+  "aliases": [],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "akshat-raghuwanshi",
+  "name": "Akshat Raghuwanshi",
+  "role": "",
+  "aliases": [],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "josh-inglis",
+  "name": "Josh Inglis",
+  "role": "",
+  "aliases": [
+   "inglis",
+   "josh english",
+   "josh inglish"
+  ],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "akash-singh",
+  "name": "Akash Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "arjun-tendulkar",
+  "name": "Arjun Tendulkar",
+  "role": "",
+  "aliases": [],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "digvesh-rathi",
+  "name": "Digvesh Rathi",
+  "role": "",
+  "aliases": [],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "mayank-yadav",
+  "name": "Mayank Yadav",
+  "role": "",
+  "aliases": [],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "mohsin-khan",
+  "name": "Mohsin Khan",
+  "role": "",
+  "aliases": [],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "prince-yadav",
+  "name": "Prince Yadav",
+  "role": "",
+  "aliases": [],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "aiden-markram",
+  "name": "Aiden Markram",
+  "role": "",
+  "aliases": [
+   "markram"
+  ],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "ayush-badoni",
+  "name": "Ayush Badoni",
+  "role": "",
+  "aliases": [
+   "a badoni",
+   "badoni"
+  ],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "mitchell-marsh",
+  "name": "Mitchell Marsh",
+  "role": "",
+  "aliases": [
+   "marsh"
+  ],
+  "team_code": "LSG",
+  "status": "Retained"
+ },
+ {
+  "player_id": "liam-livingstone",
+  "name": "Liam Livingstone",
+  "role": "",
+  "aliases": [
+   "livingstone"
+  ],
+  "team_code": "CSK",
+  "status": "Traded"
+ },
+ {
+  "player_id": "jack-edwards",
+  "name": "Jack Edwards",
+  "role": "",
+  "aliases": [],
+  "team_code": "CSK",
+  "status": "Traded"
+ },
+ {
+  "player_id": "arshdeep-singh",
+  "name": "Arshdeep Singh",
+  "role": "",
+  "aliases": [
+   "arshdeep"
+  ],
+  "team_code": "MI",
+  "status": "Traded"
+ },
+ {
+  "player_id": "khaleel-ahmed",
+  "name": "Khaleel Ahmed",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Traded"
+ },
+ {
+  "player_id": "nathan-ellis",
+  "name": "Nathan Ellis",
+  "role": "",
+  "aliases": [],
+  "team_code": "SRH",
+  "status": "Traded"
+ },
+ {
+  "player_id": "mohammed-shami",
+  "name": "Mohammed Shami",
+  "role": "",
+  "aliases": [
+   "shami"
+  ],
+  "team_code": "RR",
+  "status": "Traded"
+ },
+ {
+  "player_id": "m-siddharth",
+  "name": "M. Siddharth",
+  "role": "",
+  "aliases": [],
+  "team_code": "RR",
+  "status": "Traded"
+ },
+ {
+  "player_id": "rishabh-pant",
+  "name": "Rishabh Pant",
+  "role": "",
+  "aliases": [
+   "pant"
+  ],
+  "team_code": "DC",
+  "status": "Traded"
+ },
+ {
+  "player_id": "zeeshan-ansari",
+  "name": "Zeeshan Ansari",
+  "role": "",
+  "aliases": [],
+  "team_code": "DC",
+  "status": "Traded"
+ },
+ {
+  "player_id": "hardik-pandya",
+  "name": "Hardik Pandya",
+  "role": "",
+  "aliases": [
+   "hardik"
+  ],
+  "team_code": "PBKS",
+  "status": "Traded"
+ },
+ {
+  "player_id": "harshal-patel",
+  "name": "Harshal Patel",
+  "role": "",
+  "aliases": [],
+  "team_code": "GT",
+  "status": "Traded"
+ },
+ {
+  "player_id": "kuldeep-yadav",
+  "name": "Kuldeep Yadav",
+  "role": "",
+  "aliases": [],
+  "team_code": "LSG",
+  "status": "Traded"
+ },
+ {
+  "player_id": "sam-curran",
+  "name": "Sam Curran",
+  "role": "",
+  "aliases": [],
+  "team_code": "LSG",
+  "status": "Traded"
+ },
+ {
+  "player_id": "bevon-jacobs",
+  "name": "Bevon Jacobs",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "New Zealand"
+ },
+ {
+  "player_id": "daryl-mitchell",
+  "name": "Daryl Mitchell",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "New Zealand"
+ },
+ {
+  "player_id": "shimron-hetmyer",
+  "name": "Shimron Hetmyer",
+  "role": "",
+  "aliases": [
+   "hetmyer"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "West Indies"
+ },
+ {
+  "player_id": "ben-stokes",
+  "name": "Ben Stokes",
+  "role": "",
+  "aliases": [
+   "ben stock",
+   "benjamin stokes",
+   "stokes"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "England"
+ },
+ {
+  "player_id": "rachin-ravindra",
+  "name": "Rachin Ravindra",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "New Zealand"
+ },
+ {
+  "player_id": "wanindu-hasaranga",
+  "name": "Wanindu Hasaranga",
+  "role": "",
+  "aliases": [
+   "hasaranga"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "Sri Lanka"
+ },
+ {
+  "player_id": "shai-hope",
+  "name": "Shai Hope",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "West Indies"
+ },
+ {
+  "player_id": "anrich-nortje",
+  "name": "Anrich Nortje",
+  "role": "",
+  "aliases": [
+   "nortje"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "avesh-khan",
+  "name": "Avesh Khan",
+  "role": "",
+  "aliases": [
+   "aavesh khan",
+   "avesh"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "India"
+ },
+ {
+  "player_id": "deepak-chahar",
+  "name": "Deepak Chahar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "India"
+ },
+ {
+  "player_id": "matheesha-pathirana",
+  "name": "Matheesha Pathirana",
+  "role": "",
+  "aliases": [
+   "maheesh pathirana",
+   "mathisha pathirana",
+   "pathirana"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "Sri Lanka"
+ },
+ {
+  "player_id": "trent-boult",
+  "name": "Trent Boult",
+  "role": "",
+  "aliases": [
+   "boult",
+   "trent bolt"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "New Zealand"
+ },
+ {
+  "player_id": "mujeeb-ur-rahman",
+  "name": "Mujeeb Ur Rahman",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "Afghanistan"
+ },
+ {
+  "player_id": "dan-lawrence",
+  "name": "Dan Lawrence",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "England"
+ },
+ {
+  "player_id": "michael-bracewell",
+  "name": "Michael Bracewell",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "New Zealand"
+ },
+ {
+  "player_id": "tom-curran",
+  "name": "Tom Curran",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "England"
+ },
+ {
+  "player_id": "wiaan-mulder",
+  "name": "Wiaan Mulder",
+  "role": "",
+  "aliases": [
+   "mulder",
+   "wian mulder"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "mahli-beardman",
+  "name": "Mahli Beardman",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "Australia"
+ },
+ {
+  "player_id": "sonny-baker",
+  "name": "Sonny Baker",
+  "role": "",
+  "aliases": [
+   "soni backer"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "England"
+ },
+ {
+  "player_id": "spencer-johnson",
+  "name": "Spencer Johnson",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "Australia"
+ },
+ {
+  "player_id": "adam-milne",
+  "name": "Adam Milne",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "New Zealand"
+ },
+ {
+  "player_id": "fazalhaq-farooqi",
+  "name": "Fazalhaq Farooqi",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "Afghanistan"
+ },
+ {
+  "player_id": "gerald-coetzee",
+  "name": "Gerald Coetzee",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "will-o-rourke",
+  "name": "Will O’Rourke",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 2.0,
+  "country": "New Zealand"
+ },
+ {
+  "player_id": "allah-mohammad-ghazanfar",
+  "name": "Allah Mohammad Ghazanfar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.5,
+  "country": "Afghanistan"
+ },
+ {
+  "player_id": "keemo-paul",
+  "name": "Keemo Paul",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.5,
+  "country": "West Indies"
+ },
+ {
+  "player_id": "riley-meredith",
+  "name": "Riley Meredith",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.5,
+  "country": "Australia"
+ },
+ {
+  "player_id": "daniel-sams",
+  "name": "Daniel Sams",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.5,
+  "country": "Australia"
+ },
+ {
+  "player_id": "david-wiese",
+  "name": "David Wiese",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.5,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "jayden-seales",
+  "name": "Jayden Seales",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.5,
+  "country": "West Indies"
+ },
+ {
+  "player_id": "richard-gleeson",
+  "name": "Richard Gleeson",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.5,
+  "country": "England"
+ },
+ {
+  "player_id": "matthew-forde",
+  "name": "Matthew Forde",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.25,
+  "country": "West Indies"
+ },
+ {
+  "player_id": "billy-stanlake",
+  "name": "Billy Stanlake",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.25,
+  "country": "Australia"
+ },
+ {
+  "player_id": "duan-jansen",
+  "name": "Duan Jansen",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "nathan-smith",
+  "name": "Nathan Smith",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "New Zealand"
+ },
+ {
+  "player_id": "kusal-mendis",
+  "name": "Kusal Mendis",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "Sri Lanka"
+ },
+ {
+  "player_id": "akash-deep",
+  "name": "Akash Deep",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "India"
+ },
+ {
+  "player_id": "jaydev-unadkat",
+  "name": "Jaydev Unadkat",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "India"
+ },
+ {
+  "player_id": "tushar-deshpande",
+  "name": "Tushar Deshpande",
+  "role": "",
+  "aliases": [
+   "deshpande",
+   "despande"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "India"
+ },
+ {
+  "player_id": "maheesh-theekshana",
+  "name": "Maheesh Theekshana",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "Sri Lanka"
+ },
+ {
+  "player_id": "nikhil-chaudhary",
+  "name": "Nikhil Chaudhary",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "Australia"
+ },
+ {
+  "player_id": "mohammad-nabi",
+  "name": "Mohammad Nabi",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "Afghanistan"
+ },
+ {
+  "player_id": "ottneil-baartman",
+  "name": "Ottneil Baartman",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "umesh-yadav",
+  "name": "Umesh Yadav",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "India"
+ },
+ {
+  "player_id": "dunith-wellalage",
+  "name": "Dunith Wellalage",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "Sri Lanka"
+ },
+ {
+  "player_id": "zak-foulkes",
+  "name": "Zak Foulkes",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "New Zealand"
+ },
+ {
+  "player_id": "dushmantha-chameera",
+  "name": "Dushmantha Chameera",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "Sri Lanka"
+ },
+ {
+  "player_id": "matthew-fisher",
+  "name": "Matthew Fisher",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "New Zealand"
+ },
+ {
+  "player_id": "blair-tickner",
+  "name": "Blair Tickner",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 1.0,
+  "country": "New Zealand"
+ },
+ {
+  "player_id": "karun-nair",
+  "name": "Karun Nair",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "India"
+ },
+ {
+  "player_id": "pathum-nissanka",
+  "name": "Pathum Nissanka",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "Sri Lanka"
+ },
+ {
+  "player_id": "sineth-jayawardena",
+  "name": "Sineth Jayawardena",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "Sri Lanka"
+ },
+ {
+  "player_id": "deepak-hooda",
+  "name": "Deepak Hooda",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "India"
+ },
+ {
+  "player_id": "dian-forrester",
+  "name": "Dian Forrester",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "shamar-springer",
+  "name": "Shamar Springer",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "West Indies"
+ },
+ {
+  "player_id": "connor-esterhuizen",
+  "name": "Connor Esterhuizen",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "rahul-tripathi",
+  "name": "Rahul Tripathi",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "India"
+ },
+ {
+  "player_id": "arab-gul",
+  "name": "Arab Gul",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "Afghanistan"
+ },
+ {
+  "player_id": "james-coles",
+  "name": "James Coles",
+  "role": "",
+  "aliases": [
+   "coles"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "England"
+ },
+ {
+  "player_id": "will-sutherland",
+  "name": "Will Sutherland",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "Australia"
+ },
+ {
+  "player_id": "kuldeep-sen",
+  "name": "Kuldeep Sen",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "India"
+ },
+ {
+  "player_id": "shamar-joseph",
+  "name": "Shamar Joseph",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "West Indies"
+ },
+ {
+  "player_id": "shivam-mavi",
+  "name": "Shivam Mavi",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "India"
+ },
+ {
+  "player_id": "umran-malik",
+  "name": "Umran Malik",
+  "role": "",
+  "aliases": [
+   "umran"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "India"
+ },
+ {
+  "player_id": "nqobani-mokoena",
+  "name": "Nqobani Mokoena",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "roston-chase",
+  "name": "Roston Chase",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "West Indies"
+ },
+ {
+  "player_id": "blessing-muzarabani",
+  "name": "Blessing Muzarabani",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "Zimbabwe"
+ },
+ {
+  "player_id": "dilshan-madushanka",
+  "name": "Dilshan Madushanka",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "Sri Lanka"
+ },
+ {
+  "player_id": "chris-green",
+  "name": "Chris Green",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "Australia"
+ },
+ {
+  "player_id": "eathan-bosch",
+  "name": "Eathan Bosch",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "jason-smith",
+  "name": "Jason Smith",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "kwena-maphaka",
+  "name": "Kwena Maphaka",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "lizaad-williams",
+  "name": "Lizaad Williams",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "matthew-potts",
+  "name": "Matthew Potts",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "England"
+ },
+ {
+  "player_id": "reece-topley",
+  "name": "Reece Topley",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.75,
+  "country": "England"
+ },
+ {
+  "player_id": "nitish-rana",
+  "name": "Nitish Rana",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.5,
+  "country": "India"
+ },
+ {
+  "player_id": "andries-gous",
+  "name": "Andries Gous",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.5,
+  "country": "USA"
+ },
+ {
+  "player_id": "ishant-sharma",
+  "name": "Ishant Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.5,
+  "country": "India"
+ },
+ {
+  "player_id": "paul-walter",
+  "name": "Paul Walter",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.5,
+  "country": "England"
+ },
+ {
+  "player_id": "jordan-thompson",
+  "name": "Jordan Thompson",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.5,
+  "country": "England"
+ },
+ {
+  "player_id": "divansh-rawat",
+  "name": "Divansh Rawat",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.5,
+  "country": "India"
+ },
+ {
+  "player_id": "mahipal-lomror",
+  "name": "Mahipal Lomror",
+  "role": "",
+  "aliases": [
+   "lomror"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.4,
+  "country": "India"
+ },
+ {
+  "player_id": "abishek-porel",
+  "name": "Abishek Porel",
+  "role": "",
+  "aliases": [
+   "abhishek porel",
+   "porel"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.4,
+  "country": "India"
+ },
+ {
+  "player_id": "jakeem-pollard",
+  "name": "Jakeem Pollard",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.4,
+  "country": "West Indies"
+ },
+ {
+  "player_id": "amshi-de-silva",
+  "name": "Amshi de Silva",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.4,
+  "country": "USA"
+ },
+ {
+  "player_id": "himmat-singh",
+  "name": "Himmat Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "pukhraj-mann",
+  "name": "Pukhraj Mann",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sahil-parakh",
+  "name": "Sahil Parakh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "shahrukh-khan",
+  "name": "Shahrukh Khan",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "uday-saharan",
+  "name": "Uday Saharan",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "yash-dhull",
+  "name": "Yash Dhull",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "khilan-patel",
+  "name": "Khilan Patel",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "krish-bhagat",
+  "name": "Krish Bhagat",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "m-hemanth-reddy",
+  "name": "M Hemanth Reddy",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "manvanth-kumar",
+  "name": "Manvanth Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "nehal-wadhera",
+  "name": "Nehal Wadhera",
+  "role": "",
+  "aliases": [
+   "wadhera"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "prashant-veer",
+  "name": "Prashant Veer",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sukhdeep-singh-bajwa",
+  "name": "Sukhdeep Singh Bajwa",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "vikalp-tiwari",
+  "name": "Vikalp Tiwari",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "bipin-saurabh",
+  "name": "Bipin Saurabh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "mohammed-azharuddeen",
+  "name": "Mohammed Azharuddeen",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ravi-singh",
+  "name": "Ravi Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sdnv-prasad",
+  "name": "SDNV Prasad",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "siddharth-joon",
+  "name": "Siddharth Joon",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "tejasvi-dahiya",
+  "name": "Tejasvi Dahiya",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "yash-dalal",
+  "name": "Yash Dalal",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "abhilash-shetty",
+  "name": "Abhilash Shetty",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "mohammed-izhar",
+  "name": "Mohammed Izhar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "money-grewal",
+  "name": "Money Grewal",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "naman-tiwari",
+  "name": "Naman Tiwari",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "onkar-tarmale",
+  "name": "Onkar Tarmale",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "pratyush-kumar",
+  "name": "Pratyush Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "raj-limbani",
+  "name": "Raj Limbani",
+  "role": "",
+  "aliases": [
+   "limbani",
+   "raj libani"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "satyanarayana-raju",
+  "name": "Satyanarayana Raju",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "badal-rawat",
+  "name": "Badal Rawat",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "bailapudi-yeswanth",
+  "name": "Bailapudi Yeswanth",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "gurdeep-singh-sodhi",
+  "name": "Gurdeep Singh Sodhi",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "kartik-chadha",
+  "name": "Kartik Chadha",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "kumar-kartikeya",
+  "name": "Kumar Kartikeya",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "mayank-markande",
+  "name": "Mayank Markande",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "satvik-deswal",
+  "name": "Satvik Deswal",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "shivam-shukla",
+  "name": "Shivam Shukla",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "aaryavir-sehwag",
+  "name": "Aaryavir Sehwag",
+  "role": "",
+  "aliases": [
+   "Aryavir Sehwag",
+   "aaryaveer sehwag",
+   "aryaveer sehwag",
+   "aryavir",
+   "aryavir sehwag"
+  ],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "abhinav-manohar",
+  "name": "Abhinav Manohar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ashwin-hebbar",
+  "name": "Ashwin Hebbar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "atharva-taide",
+  "name": "Atharva Taide",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "balasubramaniam-sachin",
+  "name": "Balasubramaniam Sachin",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "kodimela-himateja",
+  "name": "Kodimela Himateja",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "shikhar-mohan",
+  "name": "Shikhar Mohan",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "vihaan-malhotra",
+  "name": "Vihaan Malhotra",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "emanjot-singh-chahal",
+  "name": "Emanjot Singh Chahal",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "karan-lal",
+  "name": "Karan Lal",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "mangesh-yadav",
+  "name": "Mangesh Yadav",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "md-kounain-quraishi",
+  "name": "Md Kounain Quraishi",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "nachiket-bhute",
+  "name": "Nachiket Bhute",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "samant-jakhar",
+  "name": "Samant Jakhar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sanvir-singh",
+  "name": "Sanvir Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "yudhvir-singh",
+  "name": "Yudhvir Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "aryan-juyal",
+  "name": "Aryan Juyal",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "harvansh-pangalia",
+  "name": "Harvansh Pangalia",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "harvik-desai",
+  "name": "Harvik Desai",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "kunal-chandela",
+  "name": "Kunal Chandela",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "kunal-singh-rathore",
+  "name": "Kunal Singh Rathore",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "robin-minz",
+  "name": "Robin Minz",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ruchit-ahir",
+  "name": "Ruchit Ahir",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "chetan-sakariya",
+  "name": "Chetan Sakariya",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "harsh-raj",
+  "name": "Harsh Raj",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "m-nidheesh",
+  "name": "M Nidheesh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "rishabh-rajput",
+  "name": "Rishabh Rajput",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "safvan-patel",
+  "name": "Safvan Patel",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "simarjeet-singh",
+  "name": "Simarjeet Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "vivek-shelar",
+  "name": "Vivek Shelar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "amit-kumar",
+  "name": "Amit Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "jhathavedh-subramanyan",
+  "name": "Jhathavedh Subramanyan",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "karthik-b-nair",
+  "name": "Karthik B Nair",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "mohit-rathee",
+  "name": "Mohit Rathee",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "rahul-bhutra",
+  "name": "Rahul Bhutra",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "rohan-bhutra",
+  "name": "Rohan Bhutra",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "vignesh-puthur",
+  "name": "Vignesh Puthur",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "vishal-nishad",
+  "name": "Vishal Nishad",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ajay-mandal",
+  "name": "Ajay Mandal",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "aman-mokhade",
+  "name": "Aman Mokhade",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ankit-kumar",
+  "name": "Ankit Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "anmolpreet-singh",
+  "name": "Anmolpreet Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "jay-jain",
+  "name": "Jay Jain",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "manan-vohra",
+  "name": "Manan Vohra",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "rahul-kumar",
+  "name": "Rahul Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "arjun-rajput",
+  "name": "Arjun Rajput",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ayush-vartak",
+  "name": "Ayush Vartak",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "deepesh-devendran",
+  "name": "Deepesh Devendran",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "kartik-yadav",
+  "name": "Kartik Yadav",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "mohit-ulva",
+  "name": "Mohit Ulva",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "rs-ambrish",
+  "name": "RS Ambrish",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "tripuresh-singh",
+  "name": "Tripuresh Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "varun-bisht",
+  "name": "Varun Bisht",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "abhishek-pathak",
+  "name": "Abhishek Pathak",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "aditya-raval",
+  "name": "Aditya Raval",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ashish-siwach",
+  "name": "Ashish Siwach",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "athish-sr",
+  "name": "Athish SR",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "dinesh-bana",
+  "name": "Dinesh Bana",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "hardik-tamore",
+  "name": "Hardik Tamore",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "rituraj-sharma",
+  "name": "Rituraj Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "tushar-raheja",
+  "name": "Tushar Raheja",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "km-asif",
+  "name": "KM Asif",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "kuldip-yadav",
+  "name": "Kuldip Yadav",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "navpreet-singh",
+  "name": "Navpreet Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "pranav-ragavendra",
+  "name": "Pranav Ragavendra",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sahil-bhaskar",
+  "name": "Sahil Bhaskar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sayan-ghosh",
+  "name": "Sayan Ghosh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "tom-balkin",
+  "name": "Tom Balkin",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "Australia"
+ },
+ {
+  "player_id": "aniket-rahal",
+  "name": "Aniket Rahal",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "jassinder-singh",
+  "name": "Jassinder Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "jikku-bright",
+  "name": "Jikku Bright",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "jishan-adil",
+  "name": "Jishan Adil",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "khairullah-nikmal",
+  "name": "Khairullah Nikmal",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "Afghanistan"
+ },
+ {
+  "player_id": "mayur-patel",
+  "name": "Mayur Patel",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ramesh-kumar",
+  "name": "Ramesh Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "tejpreet-singh",
+  "name": "Tejpreet Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "aarya-desai",
+  "name": "Aarya Desai",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "adarsh-singh",
+  "name": "Adarsh Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "danish-malewar",
+  "name": "Danish Malewar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "parth-choudhary",
+  "name": "Parth Choudhary",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "rohan-kunnummal",
+  "name": "Rohan Kunnummal",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sachin-yadav",
+  "name": "Sachin Yadav",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "salman-nizar",
+  "name": "Salman Nizar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "yajas-sharma",
+  "name": "Yajas Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "aman-bhadoriya",
+  "name": "Aman Bhadoriya",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "arjun-azad",
+  "name": "Arjun Azad",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "aryaman-singh",
+  "name": "Aryaman Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "maxwell-swaminathan",
+  "name": "Maxwell Swaminathan",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "pugazhendi-akash",
+  "name": "Pugazhendi Akash",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ritik-tada",
+  "name": "Ritik Tada",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sunny-sandhu",
+  "name": "Sunny Sandhu",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "yash-kadam",
+  "name": "Yash Kadam",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "anshuman-hooda",
+  "name": "Anshuman Hooda",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "arbind-rai",
+  "name": "Arbind Rai",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "atif-mushtaq",
+  "name": "Atif Mushtaq",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ishant-bhardwaj",
+  "name": "Ishant Bhardwaj",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "jj-basson",
+  "name": "JJ Basson",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "rakshan-readdi",
+  "name": "Rakshan Readdi",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "vidwath-kaverappa",
+  "name": "Vidwath Kaverappa",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "vijay-kumar",
+  "name": "Vijay Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "anirudh-singh",
+  "name": "Anirudh Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "anmol-sharma",
+  "name": "Anmol Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "matthew-de-villiers",
+  "name": "Matthew de Villiers",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "musaif-ajaz",
+  "name": "Musaif Ajaz",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "rahul-raj-namala",
+  "name": "Rahul Raj Namala",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "atharva-ankolekar",
+  "name": "Atharva Ankolekar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "daksh-kamra",
+  "name": "Daksh Kamra",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "dev-lakra",
+  "name": "Dev Lakra",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "eden-apple-tom",
+  "name": "Eden Apple Tom",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "madhav-singh-pathania",
+  "name": "Madhav Singh Pathania",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sairaj-patil",
+  "name": "Sairaj Patil",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "swapnil-singh",
+  "name": "Swapnil Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ganesh-suthar",
+  "name": "Ganesh Suthar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "jitender-rana",
+  "name": "Jitender Rana",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "lalit-yadav",
+  "name": "Lalit Yadav",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "manit-jasrotia",
+  "name": "Manit Jasrotia",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "parush-mandal",
+  "name": "Parush Mandal",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "dheeraj-kumar",
+  "name": "Dheeraj Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "s-sooraj-varma",
+  "name": "S Sooraj Varma",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "shubham-khajuria",
+  "name": "Shubham Khajuria",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sumeir-zaveri",
+  "name": "Sumeir Zaveri",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "yash-bhatia",
+  "name": "Yash Bhatia",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "aman-khan",
+  "name": "Aman Khan",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "atit-sheth",
+  "name": "Atit Sheth",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "chiragvir-dhindsa",
+  "name": "Chiragvir Dhindsa",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "hrithik-shokeen",
+  "name": "Hrithik Shokeen",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "mayank-rawat",
+  "name": "Mayank Rawat",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "praveen-dubey",
+  "name": "Praveen Dubey",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "tanush-kotian",
+  "name": "Tanush Kotian",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "yuvraj-chaudhary",
+  "name": "Yuvraj Chaudhary",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ajay-yadav",
+  "name": "Ajay Yadav",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "gideon-peters",
+  "name": "Gideon Peters",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "South Africa"
+ },
+ {
+  "player_id": "harsh-tanna",
+  "name": "Harsh Tanna",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "irfan-umair",
+  "name": "Irfan Umair",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sayed-irfan-aftab",
+  "name": "Sayed Irfan Aftab",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sunil-kumar",
+  "name": "Sunil Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "divyansh-joshi",
+  "name": "Divyansh Joshi",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "kartik-siddhu",
+  "name": "Kartik Siddhu",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "r-rajkumar",
+  "name": "R Rajkumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "rajandeep-singh",
+  "name": "Rajandeep Singh",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sammar-gajjar",
+  "name": "Sammar Gajjar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "shubhang-hegde",
+  "name": "Shubhang Hegde",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "vanshaj-sharma",
+  "name": "Vanshaj Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "yash-dabas",
+  "name": "Yash Dabas",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "aryan-pandey",
+  "name": "Aryan Pandey",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ashwanth-valthapa",
+  "name": "Ashwanth Valthapa",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "harsh-tyagi",
+  "name": "Harsh Tyagi",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "luckyraj-vaghela",
+  "name": "Luckyraj Vaghela",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "mopada-ravikiran",
+  "name": "Mopada Ravikiran",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "rohit-kumar",
+  "name": "Rohit Kumar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "yash-rathod",
+  "name": "Yash Rathod",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "ankit-dabas",
+  "name": "Ankit Dabas",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "irfan-ul-haq",
+  "name": "Irfan ul-Haq",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "jitender-pal",
+  "name": "Jitender Pal",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "jonty-sidhu",
+  "name": "Jonty Sidhu",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "pavan-shankar",
+  "name": "Pavan Shankar",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "rohan-rana",
+  "name": "Rohan Rana",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "siddhant-bansal",
+  "name": "Siddhant Bansal",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ },
+ {
+  "player_id": "sumit-sharma",
+  "name": "Sumit Sharma",
+  "role": "",
+  "aliases": [],
+  "team_code": "",
+  "status": "In auction",
+  "base_price": 0.3,
+  "country": "India"
+ }
+]

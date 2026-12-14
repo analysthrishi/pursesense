@@ -1,0 +1,92 @@
+[
+ {
+  "team_code": "CSK",
+  "name": "Chennai Super Kings",
+  "total_purse": null,
+  "remaining_purse": 28.05,
+  "slots_left": 6,
+  "retained_count": 19,
+  "as_of": "2026-12-14"
+ },
+ {
+  "team_code": "DC",
+  "name": "Delhi Capitals",
+  "total_purse": null,
+  "remaining_purse": 39.5,
+  "slots_left": 9,
+  "retained_count": 14,
+  "as_of": "2026-12-14"
+ },
+ {
+  "team_code": "GT",
+  "name": "Gujarat Titans",
+  "total_purse": null,
+  "remaining_purse": 8.75,
+  "slots_left": 3,
+  "retained_count": 23,
+  "as_of": "2026-12-14"
+ },
+ {
+  "team_code": "KKR",
+  "name": "Kolkata Knight Riders",
+  "total_purse": null,
+  "remaining_purse": 41.65,
+  "slots_left": 8,
+  "retained_count": 16,
+  "as_of": "2026-12-14"
+ },
+ {
+  "team_code": "LSG",
+  "name": "Lucknow Super Giants",
+  "total_purse": null,
+  "remaining_purse": 47.45,
+  "slots_left": 7,
+  "retained_count": 16,
+  "as_of": "2026-12-14"
+ },
+ {
+  "team_code": "MI",
+  "name": "Mumbai Indians",
+  "total_purse": null,
+  "remaining_purse": 30.25,
+  "slots_left": 9,
+  "retained_count": 16,
+  "as_of": "2026-12-14"
+ },
+ {
+  "team_code": "PBKS",
+  "name": "Punjab Kings",
+  "total_purse": null,
+  "remaining_purse": 18.6,
+  "slots_left": 7,
+  "retained_count": 19,
+  "as_of": "2026-12-14"
+ },
+ {
+  "team_code": "RCB",
+  "name": "Royal Challengers Bengaluru",
+  "total_purse": null,
+  "remaining_purse": 14.15,
+  "slots_left": 5,
+  "retained_count": 20,
+  "as_of": "2026-12-14"
+ },
+ {
+  "team_code": "RR",
+  "name": "Rajasthan Royals",
+  "total_purse": null,
+  "remaining_purse": 27.05,
+  "slots_left": 6,
+  "retained_count": 17,
+  "as_of": "2026-12-14"
+ },
+ {
+  "team_code": "SRH",
+  "name": "Sunrisers Hyderabad",
+  "total_purse": null,
+  "remaining_purse": 40.15,
+  "slots_left": 7,
+  "retained_count": 17,
+  "as_of": "2026-12-14"
+ }
+]

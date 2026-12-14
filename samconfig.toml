@@ -1,0 +1,9 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "pursesense"
+region = "eu-west-2"
+resolve_s3 = true
+s3_prefix = "pursesense"
+capabilities = "CAPABILITY_IAM"
+confirm_changeset = false

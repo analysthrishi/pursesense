@@ -1,0 +1,45 @@
+# PurseSense
+
+Live YouTube fan consensus on IPL 2027 auction targets. The product rules are in `CLAUDE.md`.
+
+## Parts
+| Folder | What it is |
+|---|---|
+| `backend/` | Python 3.12 Lambdas: `ingest` (every 3 min), `aggregate`, `api` |
+| `template.yaml` | AWS SAM stack `pursesense` in eu-west-2 |
+| `frontend/` | Next.js static site, hosted on AWS Amplify |
+| `data/` | Seed players and franchises (compiled from news reports, verify before use) |
+| `scripts/` | `seed.py`, `import_old_comments.py`, `phase.py`, `eval_labels.py` |
+
+## Commands
+```bash
+python -m pytest tests                 # unit tests
+sam build && sam deploy                # backend (see parameters below)
+python scripts/seed.py                 # load players and franchises
+python scripts/import_old_comments.py  # rehearsal data from the earlier collector
+python scripts/phase.py Marquee        # record that an auction phase has started
+cd frontend && npm ci && npm run build # static site in frontend/out
+```
+
+## Stack parameters
+| Parameter | Auction day | Rehearsal |
+|---|---|---|
+| `WindowFrom` / `WindowUntil` | defaults (09:00 to 24:00 IST, 16 Dec) | `2026-12-01T00:00:00Z` / `2026-12-16T00:00:00Z` |
+| `IngestState` | `ENABLED` | `DISABLED` |
+| `DashboardOrigin` | the Amplify URL | `http://localhost:3000` |
+
+A deploy that omits a parameter keeps the value the stack already has, so set
+`WindowFrom` and `WindowUntil` back explicitly before auction day.
+
+## Not done yet
+- **YouTube API key access** (`backend/common/secrets.py` and its permission in
+  `template.yaml`). Ingest cannot run until it is written.
+- Amplify connection to GitHub, then `DashboardOrigin` set to the Amplify URL.
+- Switching off the earlier collector (`collector_enabled = false` in the old Terraform)
+  once PurseSense ingest is verified.
+
+## Known limits
+- Tone is judged by keywords. On 56 hand-marked comments it agreed 59% of the time,
+  below the 66% you get by labelling everything Positive.
+- Few comments judge a price, so few players reach the 5 judgements needed to be plotted.
+- The Squad page is a pre-auction snapshot and shows no sales.
