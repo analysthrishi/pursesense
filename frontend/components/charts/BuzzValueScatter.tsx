@@ -57,7 +57,7 @@ function Details({ active, payload }: { active?: boolean; payload?: readonly { p
       <p>Buzz {p.buzz_score} from {p.mention_count} mentions</p>
       {kind === "unsold"
         ? <p className="text-muted">No price to judge, so no value score</p>
-        : <p>Value {p.value_approval_pct}% of {p.value_comments} price judgements{kind === "sold" ? " since the sale" : ""}</p>}
+        : <p>Value {p.value_approval_pct}% positive, of {p.value_comments} positive or negative comments{kind === "sold" ? " since the sale" : ""}</p>}
     </div>
   );
 }
@@ -84,7 +84,7 @@ export default function BuzzValueScatter({ players }: { players: Player[] }) {
   }));
 
   return (
-    <Panel title="Buzz vs. Value" note="Auction players: 5+ price judgements, or 10+ mentions if unsold">
+    <Panel title="Buzz vs. Value" note="Auction players with a positive or negative comment; unsold players need 10+ mentions">
       <div className="mb-2 flex flex-wrap gap-x-5 gap-y-1 text-xs text-muted">
         {SERIES.map((s) => (
           <span key={s.key} className="flex items-center gap-1.5">
@@ -139,7 +139,7 @@ export default function BuzzValueScatter({ players }: { players: Player[] }) {
         <div className="mt-2 max-h-72 overflow-auto">
           <table className="w-full text-left text-xs tabular-nums">
             <thead className="text-muted">
-              <tr><th className="py-1">Player</th><th>Result</th><th>Mentions</th><th>Buzz</th><th>Value</th><th>Judgements</th></tr>
+              <tr><th className="py-1">Player</th><th>Result</th><th>Mentions</th><th>Buzz</th><th>Value</th><th>Pos + neg comments</th></tr>
             </thead>
             <tbody>
               {players.slice(0, 100).map((p) => (

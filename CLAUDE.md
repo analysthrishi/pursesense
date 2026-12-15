@@ -31,8 +31,9 @@ Live YouTube auction chatter moves too fast and mixes star-power hype with genui
   - `Raw_Buzz = Direct_Mentions + (0.2 * Total_Likes) + (0.5 * Total_Replies)`
   - `Buzz_Score = (Player_Raw_Buzz / Max_Player_Raw_Buzz_In_Batch) * 100`
 - **Value Sentiment % (Y-Axis, 0–100%):**
-  - Excludes neutral comments.
-  - `Value_Approval_Pct = (Worth_It_Comments / (Worth_It_Comments + Overhyped_Comments)) * 100`
+  - Excludes neutral comments. Based on comment tone, with no minimum number of comments.
+  - `Value_Approval_Pct = (Positive_Comments / (Positive_Comments + Negative_Comments)) * 100`
+  - A comment posted again on the same video with the same text (20+ characters) counts once.
 - **Scatter Plot Quadrants:**
   - Vertical midline at `Buzz = 50`, horizontal midline at `Value = 50%`.
   - Top-Right: Consensus Star / Worth It | Bottom-Right: Overhyped | Top-Left: Hidden Gem / Bargain | Bottom-Left: Low Priority.

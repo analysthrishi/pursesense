@@ -7,7 +7,8 @@ import logging
 from common import config, db
 from common.models import now_utc, to_iso
 
-from .build import ALL, build_views, from_channels, hot_comments, in_window
+from .build import (ALL, build_views, from_channels, hot_comments, in_window,
+                    without_repeats)
 
 log = logging.getLogger()
 log.setLevel(logging.INFO)
@@ -23,6 +24,8 @@ def handler(event, context):
         video_channels = {v["video_id"]: v.get("channel_id", "")
                           for v in db.scan_all(config.VIDEOS_TABLE)}
         rows = from_channels(rows, video_channels, config.CHANNEL_IDS)
+    stored = len(rows)
+    rows = without_repeats(rows)
 
     views = build_views(rows, players, started)
     stamp = to_iso(now_utc())
@@ -40,7 +43,8 @@ def handler(event, context):
 
     videos.put_item(Item={"video_id": "__hot__", "comments": hot_comments(rows)})
 
-    summary = {"rows_in_window": len(rows), "players_seen": len(
+    summary = {"rows_in_window": stored, "repeat_rows_dropped": stored - len(rows),
+               "players_seen": len(
         views[ALL]["tones"]["all"]["players"]), "updated_at": stamp}
     log.info(json.dumps(summary))
     return summary

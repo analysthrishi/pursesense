@@ -44,5 +44,8 @@ parameter (default `pursesenseyoutubekey`), as a bare string or one-field JSON.
 ## Known limits
 - Tone is judged by keywords. On 56 hand-marked comments it agreed 59% of the time,
   below the 66% you get by labelling everything Positive.
-- Few comments judge a price, so few players reach the 5 judgements needed to be plotted.
+- Value % is the Positive share of Positive and Negative comments, so it inherits the tone
+  accuracy above and leans high. A player with one comment can sit at 0% or 100%.
+- One comment's tone is copied to every player it names, so list comments (squad
+  predictions, "must buy" lists) move several players at once.
 - The Squad page is a pre-auction snapshot and shows no sales.

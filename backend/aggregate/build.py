@@ -1,10 +1,10 @@
 """Build the ready-to-serve dashboard data from comment rows. No AWS here."""
 
+import re
 from collections import defaultdict
 
-from common.models import (NEGATIVE, NEUTRAL, NO_PLAYER, OVERHYPED, POSITIVE, SOLD,
-                           SQUAD_STATUSES, TEAMS, TONES, UNSOLD, WORTH_IT, parse_iso,
-                           to_iso)
+from common.models import (NEGATIVE, NEUTRAL, NO_PLAYER, POSITIVE, SOLD, SQUAD_STATUSES,
+                           TEAMS, TONES, UNSOLD, parse_iso, to_iso)
 
 from .phases import phase_at
 from .scoring import buzz_score, quadrant, raw_buzz, value_approval_pct
@@ -35,8 +35,36 @@ def unique_comments(rows):
     return list({r["comment_id"]: r for r in rows}.values())
 
 
+# Shorter comments ("Ben stokes", "good pick") are often written by different people
+# who happen to type the same thing, so only longer text can count as a repeat.
+REPEAT_MIN_CHARS = 20
+
+
+def _same_text(text):
+    """Lower case, with punctuation, emoji and spacing ignored."""
+    return " ".join(re.sub(r"[\W_]+", " ", text.lower()).split())
+
+
+def without_repeats(rows):
+    """Count a comment once when the same text is posted again on the same video.
+
+    The first one posted stays; later copies are dropped from every figure (mentions,
+    likes, tone, timeline, evidence). Comments are not stored with a username, so
+    "same video and same long text" stands in for "same person posting twice".
+    Nothing is deleted from the table.
+    """
+    first, dropped = {}, set()
+    for r in sorted(unique_comments(rows), key=lambda r: (r["timestamp"], r["comment_id"])):
+        text = _same_text(r.get("text", ""))
+        if len(text) < REPEAT_MIN_CHARS:
+            continue
+        if first.setdefault((r["video_id"], text), r["comment_id"]) != r["comment_id"]:
+            dropped.add(r["comment_id"])
+    return [r for r in rows if r["comment_id"] not in dropped]
+
+
 def _totals(rows):
-    """Per player: mentions, likes, replies, worth-it and overhyped counts."""
+    """Per player: mentions, likes, replies, Positive and Negative comment counts."""
     totals = defaultdict(lambda: [0, 0, 0, 0, 0])
     for r in rows:
         if r["player_id"] == NO_PLAYER:
@@ -45,8 +73,8 @@ def _totals(rows):
         t[0] += 1
         t[1] += int(r["like_count"])
         t[2] += int(r["reply_count"])
-        t[3] += r["value_tag"] == WORTH_IT
-        t[4] += r["value_tag"] == OVERHYPED
+        t[3] += r["tone"] == POSITIVE
+        t[4] += r["tone"] == NEGATIVE
     return totals
 
 
@@ -56,10 +84,10 @@ def in_contest(rows, players):
 
 
 def judged_rows(rows, players):
-    """Rows that count as price judgements.
+    """Rows that count towards Value (the Positive and Negative comments).
 
-    Before a player is sold, "worth it" is a prediction, not a verdict on the price,
-    so a sold player's judgements start at the sale time. Timestamps share one ISO
+    Before a player is sold, a comment is a view on the player, not on the price paid,
+    so a sold player's Value starts at the sale time. Timestamps share one ISO
     format, so comparing the strings compares the times.
     """
     def counts(r):
@@ -78,9 +106,9 @@ def player_metrics(rows, buzz_rows, players, max_raw):
         if not player or player.get("status") in SQUAD_STATUSES:
             continue
         unsold = player.get("status") == UNSOLD
-        worth, over = (0, 0) if unsold else (value[player_id][3], value[player_id][4])
+        positive, negative = (0, 0) if unsold else (value[player_id][3], value[player_id][4])
         score = buzz_score(raw_buzz(mentions, likes, replies), max_raw)
-        pct = value_approval_pct(worth, over)
+        pct = value_approval_pct(positive, negative)
         out.append({
             "player_id": player_id,
             "name": player["name"],
@@ -91,9 +119,9 @@ def player_metrics(rows, buzz_rows, players, max_raw):
             "sold_price": float(player["sold_price"]) if player.get("sold_price") else None,
             "buzz_score": score,
             "value_approval_pct": pct,
-            "value_comments": worth + over,
+            "value_comments": positive + negative,
             "mention_count": mentions,
-            "quadrant": quadrant(score, pct, worth + over, mentions if unsold else None),
+            "quadrant": quadrant(score, pct, mentions if unsold else None),
         })
     return sorted(out, key=lambda p: (-p["buzz_score"], p["name"]))
 
