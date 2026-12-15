@@ -42,22 +42,46 @@ const seriesOf = (p: Player): SeriesKey =>
 
 type Point = Player & { plot_y: number | null; label: string };
 
+const count = (n: number, noun: string) => `${n} ${noun}${n === 1 ? "" : "s"}`;
+
+/**
+ * The four tooltip lines, the same shape for every plotted point:
+ *   name
+ *   <result> · Base price <price>
+ *   Buzz: <0-100> / 100 (relative to the most-discussed player) · <n> comments
+ *   Fan sentiment: <positive> of <n> opinionated comments are positive (<pct>%)
+ */
+function describe(p: Player) {
+  const kind = seriesOf(p);
+  const result = kind === "sold" ? `Sold to ${p.team_code} for ${price(p.sold_price)}`
+    : kind === "unsold" ? "Unsold so far" : "Not sold yet";
+  const base = p.base_price == null ? "Base price not listed" : `Base price ${price(p.base_price)}`;
+  const n = p.value_comments;
+  const pct = p.value_approval_pct;
+  // pct is rounded to 0.1, so for fewer than 1,000 comments this recovers the exact count
+  const positive = pct == null ? 0 : Math.round((pct / 100) * n);
+  const sentiment = kind === "unsold" ? "not scored for unsold players (no price to judge)"
+    : pct == null ? `no positive or negative comments${kind === "sold" ? " since the sale" : ""} yet`
+    : `${positive} of ${n} opinionated ${n === 1 ? "comment" : "comments"}`
+      + `${kind === "sold" ? " since the sale" : ""} ${n === 1 ? "is" : "are"} positive (${Math.round(pct)}%)`;
+  return {
+    title: p.name,
+    status: `${result} · ${base}`,
+    buzz: `Buzz: ${Math.round(p.buzz_score)} / 100 (relative to the most-discussed player) · ${count(p.mention_count, "comment")}`,
+    sentiment: `Fan sentiment: ${sentiment}`,
+  };
+}
+
 function Details({ active, payload }: { active?: boolean; payload?: readonly { payload: Point }[] }) {
   const p = payload?.[0]?.payload;
   if (!active || !p) return null;
-  const kind = seriesOf(p);
+  const line = describe(p);
   return (
-    <div className="rounded-sharp border border-line bg-bg p-3 text-xs">
-      <p className="text-sm font-semibold">{p.name}</p>
-      <p className="text-muted">
-        {kind === "sold" ? `Sold to ${p.team_code} for ${price(p.sold_price)}`
-          : kind === "unsold" ? "Unsold so far"
-          : `${p.team_code || p.status} | Base price ${price(p.base_price)}`}
-      </p>
-      <p>Buzz {p.buzz_score} from {p.mention_count} mentions</p>
-      {kind === "unsold"
-        ? <p className="text-muted">No price to judge, so no value score</p>
-        : <p>Value {p.value_approval_pct}% positive, of {p.value_comments} positive or negative comments{kind === "sold" ? " since the sale" : ""}</p>}
+    <div className="max-w-lg rounded-sharp border border-line bg-bg p-3 text-xs">
+      <p className="text-sm font-semibold">{line.title}</p>
+      <p className="text-muted">{line.status}</p>
+      <p>{line.buzz}</p>
+      <p>{line.sentiment}</p>
     </div>
   );
 }
