@@ -45,11 +45,19 @@ def hours_since(stamp):
 
 def add_video(videos, known, video_id, snippet):
     if video_id in known:
+        channel_id = snippet.get("channelId", "")
+        if channel_id and not known[video_id].get("channel_id"):
+            # videos saved before channel filtering existed get their channel now
+            videos.update_item(Key={"video_id": video_id},
+                               UpdateExpression="SET channel_id = :c",
+                               ExpressionAttributeValues={":c": channel_id})
+            known[video_id]["channel_id"] = channel_id
         return 0
     item = {
         "video_id": video_id,
         "title": snippet.get("title", ""),
         "published_at": snippet.get("publishedAt", ""),
+        "channel_id": snippet.get("channelId", ""),
         "added_at": to_iso(now_utc()),
     }
     videos.put_item(Item=item)
@@ -145,8 +153,10 @@ def read_video(youtube, matcher, video, comments, videos):
 
 def reading_order(videos):
     """Alternate between the busiest videos and the ones waiting longest."""
+    # With channels configured, read only videos uploaded by those channels
     active = [v for v in videos
               if not v.get("disabled")
+              and (not CHANNEL_IDS or v.get("channel_id") in CHANNEL_IDS)
               and hours_since(v.get("published_at") or v.get("added_at")) <= ACTIVE_DAYS * 24]
     waiting = sorted(active, key=lambda v: v.get("last_checked", ""))
     busy = sorted((v for v in active if v.get("last_new")),

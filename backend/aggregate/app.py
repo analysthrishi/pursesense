@@ -7,7 +7,7 @@ import logging
 from common import config, db
 from common.models import now_utc, to_iso
 
-from .build import ALL, build_views, hot_comments, in_window
+from .build import ALL, build_views, from_channels, hot_comments, in_window
 
 log = logging.getLogger()
 log.setLevel(logging.INFO)
@@ -19,6 +19,10 @@ def handler(event, context):
                      config.WINDOW_FROM, config.WINDOW_UNTIL)
     videos = db.table(config.VIDEOS_TABLE)
     started = videos.get_item(Key={"video_id": "__phase__"}).get("Item", {}).get("started", {})
+    if config.CHANNEL_IDS:
+        video_channels = {v["video_id"]: v.get("channel_id", "")
+                          for v in db.scan_all(config.VIDEOS_TABLE)}
+        rows = from_channels(rows, video_channels, config.CHANNEL_IDS)
 
     views = build_views(rows, players, started)
     stamp = to_iso(now_utc())

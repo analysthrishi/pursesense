@@ -18,6 +18,18 @@ def in_window(rows, window_from, window_until):
     return [r for r in rows if start <= parse_iso(r["timestamp"]) < end]
 
 
+def from_channels(rows, video_channels, channel_ids):
+    """Keep rows on videos uploaded by the listed channels.
+
+    video_channels maps video_id to channel_id. A video with no known channel is
+    dropped. An empty channel list turns the filter off.
+    """
+    if not channel_ids:
+        return rows
+    allowed = set(channel_ids)
+    return [r for r in rows if video_channels.get(r.get("video_id")) in allowed]
+
+
 def unique_comments(rows):
     return list({r["comment_id"]: r for r in rows}.values())
 

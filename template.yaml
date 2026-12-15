@@ -25,7 +25,7 @@ Parameters:
   ChannelIds:
     Type: String
     Default: >-
-      UCEzB47eM-HZu04f4mB2nycg,UCp10aBPqcOeBbEg7d_K9SBw,UCkpgyRmcNy-aZFLUkKkWK4w,UCvRa1LWA_-aARq1AQMC4AyA,UCCq1xDJMBRF61kiOgU90_kw,UCl23mvQ3321L7zO6JyzhVmg,UCCBe9iIoN9Ar-Elluxca-Xw,UC-mi8xUqL43BMlhvJbAf-Ew,UC2J_VKrAzOEJuQvFFtj3KUw,UCScgEv0U9Wcnk24KfAzGTXg,UCmqfX0S3x0I3uwLkPdpX03w,UCujuVKmt_utAQZJghxlRMIQ,UCSRQXk5yErn4e14vN76upOw,UCQYRGzYaVa7aWd8TsbjdJ6Q,UCYbge2419-UBBDyv6frJ3jA
+      UCEzB47eM-HZu04f4mB2nycg,UCp10aBPqcOeBbEg7d_K9SBw,UCkpgyRmcNy-aZFLUkKkWK4w,UCvRa1LWA_-aARq1AQMC4AyA,UCCq1xDJMBRF61kiOgU90_kw,UCl23mvQ3321L7zO6JyzhVmg,UCCBe9iIoN9Ar-Elluxca-Xw,UC-mi8xUqL43BMlhvJbAf-Ew,UC2J_VKrAzOEJuQvFFtj3KUw,UCScgEv0U9Wcnk24KfAzGTXg,UCmqfX0S3x0I3uwLkPdpX03w,UCujuVKmt_utAQZJghxlRMIQ,UCSRQXk5yErn4e14vN76upOw,UCQYRGzYaVa7aWd8TsbjdJ6Q,UCYbge2419-UBBDyv6frJ3jA,UCmxGJTBHRnh96Cz8Z0aQnPQ,UCWyYucJWyj-jTHvZRjUcbTA,UCMdAkUOInD8GSuuacxWd-ag,UCUrgSQ5qiwW6KRm7QflaIYA
 
 Globals:
   Function:
@@ -124,6 +124,9 @@ Resources:
         Variables:
           AGGREGATE_FUNCTION: !Ref AggregateFunction
           CHANNEL_IDS: !Ref ChannelIds
+          # Strictly the listed channels: no keyword search for other videos
+          SEARCH_QUERIES: ''
+          TEAM_QUERIES: ''
           YOUTUBE_SECRET_ID: !Ref YouTubeSecretName
       Policies:
         - Statement:
@@ -151,6 +154,9 @@ Resources:
       MemorySize: 1024
       Timeout: 120
       LoggingConfig: {LogGroup: !Ref AggregateLogGroup}
+      Environment:
+        Variables:
+          CHANNEL_IDS: !Ref ChannelIds
       Policies:
         - DynamoDBReadPolicy: {TableName: !Ref PlayersTable}
         - DynamoDBReadPolicy: {TableName: !Ref CommentsTable}
