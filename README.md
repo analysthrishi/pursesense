@@ -23,10 +23,29 @@ python scripts/outcome.py unsold "Bevon Jacobs"           # record an unsold pla
 cd frontend && npm ci && npm run build # static site in frontend/out
 ```
 
+## Auction day (16 Dec 2026, 11:00 IST)
+Turn ingest on and move the dashboard window to the auction day. Every parameter is stated, because
+a deploy that leaves one out keeps the stack's old value. Run from PowerShell (`sam` is not on the
+Bash path):
+```powershell
+sam build
+sam deploy --parameter-overrides IngestState=ENABLED WindowFrom=2026-12-15T18:30:00Z WindowUntil=2026-12-16T18:30:00Z DashboardOrigin=https://pursesense.amplify.app YouTubeSecretName=pursesenseyoutubekey
+```
+`ChannelIds` is kept from the stack (the 19 channels). Add `--no-execute-changeset` to preview first.
+The window is a display filter on when a comment was posted (00:00 to 24:00 IST on 16 Dec), so the
+page fills with the first ingest run and can be deployed any time before the auction. Everything
+before 11:00 IST shows as "Pre-auction".
+During the auction:
+```bash
+python scripts/phase.py Capped                        # when a phase really starts
+python scripts/outcome.py sold "Cameron Green" KKR 25.2
+python scripts/outcome.py unsold "Bevon Jacobs"
+```
+
 ## Stack parameters
 | Parameter | Auction day | Rehearsal |
 |---|---|---|
-| `WindowFrom` / `WindowUntil` | defaults (09:00 to 24:00 IST, 16 Dec) | `2026-12-01T00:00:00Z` / `2026-12-16T00:00:00Z` |
+| `WindowFrom` / `WindowUntil` | `2026-12-15T18:30:00Z` / `2026-12-16T18:30:00Z` (00:00 to 24:00 IST, 16 Dec) | `2026-12-01T00:00:00Z` / `2026-12-16T00:00:00Z` |
 | `IngestState` | `ENABLED` | `DISABLED` |
 | `DashboardOrigin` | `https://pursesense.amplify.app` | the same (`http://localhost:3000` for local work) |
 
