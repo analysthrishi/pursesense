@@ -9,11 +9,18 @@ import { price } from "@/lib/format";
 import type { Player } from "@/lib/types";
 
 const AXIS = { stroke: "#27272a", tick: { fill: "#a1a1aa", fontSize: 12 } };
+// Axis sizes are fixed so the quadrant captions can sit just inside the plot
+// area, clear of the tick numbers: left = Y axis 52 + 8, bottom = margin 16 +
+// X axis 40 + 8, right = margin 24 + 8. The top captions stay in the top margin,
+// above the plot, so labels of players near 100% never print over them.
+const Y_AXIS_WIDTH = 52;
+const X_AXIS_HEIGHT = 40;
+const MARGIN = { top: 24, right: 24, bottom: 16, left: 0 };
 const QUADRANTS = [
-  ["left-12 top-2", "Hidden Gem / Bargain"],
-  ["right-4 top-2", "Consensus Star / Worth It"],
-  ["left-12 bottom-12", "Low Priority"],
-  ["right-4 bottom-12", "Overhyped"],
+  ["left-[60px] top-1", "Hidden Gem / Bargain"],
+  ["right-8 top-1", "Consensus Star / Worth It"],
+  ["left-[60px] bottom-16", "Low Priority"],
+  ["right-8 bottom-16", "Overhyped"],
 ];
 
 function Details({ active, payload }: { active?: boolean; payload?: readonly { payload: Player }[] }) {
@@ -51,11 +58,14 @@ export default function BuzzValueScatter({ players }: { players: Player[] }) {
           </span>
         ))}
         <ResponsiveContainer width="100%" height="100%">
-          <ScatterChart margin={{ top: 24, right: 24, bottom: 16, left: 0 }}>
+          <ScatterChart margin={MARGIN}>
             <CartesianGrid stroke="#1c1c1f" />
-            <XAxis type="number" dataKey="buzz_score" domain={[0, 100]} name="Buzz" {...AXIS}
-              label={{ value: "Buzz index", position: "insideBottom", offset: -8, fill: "#a1a1aa", fontSize: 12 }} />
-            <YAxis type="number" dataKey="value_approval_pct" domain={[-4, 116]} ticks={[0, 25, 50, 75, 100]} name="Value" unit="%" {...AXIS} />
+            <XAxis type="number" dataKey="buzz_score" domain={[0, 100]} name="Buzz"
+              height={X_AXIS_HEIGHT} {...AXIS}
+              label={{ value: "Buzz index", position: "insideBottom", offset: 0, fill: "#a1a1aa", fontSize: 12 }} />
+            {/* room under 0% and over 100% keeps the captions off the points */}
+            <YAxis type="number" dataKey="value_approval_pct" domain={[-14, 114]}
+              ticks={[0, 25, 50, 75, 100]} name="Value" unit="%" width={Y_AXIS_WIDTH} {...AXIS} />
             <ReferenceLine x={50} stroke="#d4af37" strokeOpacity={0.5} />
             <ReferenceLine y={50} stroke="#d4af37" strokeOpacity={0.5} />
             <Tooltip content={<Details />} cursor={false} />

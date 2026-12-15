@@ -17,10 +17,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="font-sans antialiased">
         <Header />
         <main className="mx-auto max-w-7xl space-y-4 px-6 py-6">{children}</main>
-        <footer className="mx-auto max-w-7xl px-6 pb-8 text-xs text-muted">
+        <footer className="mx-auto max-w-7xl px-6 pb-4 pt-1 text-[11px] leading-snug text-muted">
           Independent project, not affiliated with the IPL, BCCI or YouTube. Comments come from
-          public YouTube videos. Tone and value are judged by keyword rules, which miss sarcasm and
-          much Hinglish.
+          public YouTube videos; tone and value are keyword-based and miss sarcasm and much Hinglish.
         </footer>
       </body>
     </html>

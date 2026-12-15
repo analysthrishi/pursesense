@@ -16,12 +16,14 @@ const SERIES = [
 ] as const;
 
 const MIN_COMMENTS = 5;
+// Same width on both Y axes, so the two plots line up under the shared cursor.
+const Y_AXIS_WIDTH = 48;
 const AXIS = { stroke: "#27272a", tick: { fill: "#a1a1aa", fontSize: 12 } };
 const TOOLTIP = { background: "#0b0b0c", border: "1px solid #27272a", borderRadius: 2, fontSize: 12 };
 
 /** Over more than 36 hours, 15-minute points are noise: add them up per day. */
 function toSeries(points: Point[]) {
-  if (!points.length) return { daily: false, data: [] };
+  if (!points.length) return { daily: false, data: [], domain: undefined };
   const span = Date.parse(points[points.length - 1].timestamp) - Date.parse(points[0].timestamp);
   const daily = span > 36 * 3600 * 1000;
   const groups = new Map<string, { at: number; phase: string; n: number; pos: number; neu: number; neg: number }>();
@@ -42,11 +44,15 @@ function toSeries(points: Point[]) {
     at: g.at, phase: g.phase, volume: g.n,
     positive: share(g.pos, g.n), neutral: share(g.neu, g.n), negative: share(g.neg, g.n),
   }));
-  return { daily, data };
+  // Pad the time axis by half a bucket each side, so the first and last bars sit
+  // fully inside the plot instead of half under the Y axis or off the right edge.
+  const half = (daily ? 24 * 3600 * 1000 : 15 * 60 * 1000) / 2;
+  const domain: [number, number] = [data[0].at - half, data[data.length - 1].at + half];
+  return { daily, data, domain };
 }
 
 export default function SentimentTimeline({ points, tone }: { points: Point[]; tone: Tone }) {
-  const { daily, data } = toSeries(points);
+  const { daily, data, domain } = toSeries(points);
   const label = (at: number) => (daily ? day(at) : clock(at));
   const title = (at: unknown) => {
     const row = data.find((d) => d.at === at);
@@ -64,9 +70,9 @@ export default function SentimentTimeline({ points, tone }: { points: Point[]; t
             <ResponsiveContainer width="100%" height="100%">
               <LineChart data={data} syncId="timeline" margin={{ top: 20, right: 16, bottom: 0, left: 0 }}>
                 <CartesianGrid stroke="#1c1c1f" vertical={false} />
-                <XAxis dataKey="at" type="number" scale="time" domain={["dataMin", "dataMax"]}
+                <XAxis dataKey="at" type="number" scale="time" domain={domain}
                   tickFormatter={label} {...AXIS} />
-                <YAxis domain={[0, 100]} unit="%" {...AXIS} />
+                <YAxis domain={[0, 100]} unit="%" width={Y_AXIS_WIDTH} {...AXIS} />
                 <Tooltip contentStyle={TOOLTIP} labelFormatter={title} />
                 <Legend wrapperStyle={{ fontSize: 12 }} />
                 {changes.map((c) => (
@@ -86,8 +92,8 @@ export default function SentimentTimeline({ points, tone }: { points: Point[]; t
           <div className="h-24">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={data} syncId="timeline" margin={{ top: 4, right: 16, bottom: 0, left: 0 }}>
-                <XAxis dataKey="at" type="number" scale="time" domain={["dataMin", "dataMax"]} hide />
-                <YAxis {...AXIS} />
+                <XAxis dataKey="at" type="number" scale="time" domain={domain} hide />
+                <YAxis allowDecimals={false} width={Y_AXIS_WIDTH} {...AXIS} />
                 <Tooltip contentStyle={TOOLTIP} labelFormatter={title} cursor={{ fill: "#27272a" }} />
                 <Bar dataKey="volume" name="Comments" fill="#d4af37" isAnimationActive={false} />
               </BarChart>
