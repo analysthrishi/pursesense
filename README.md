@@ -8,7 +8,7 @@ Live YouTube fan consensus on IPL 2027 auction targets. The product rules are in
 | `backend/` | Python 3.12 Lambdas: `ingest` (every 3 min), `aggregate`, `api` |
 | `template.yaml` | AWS SAM stack `pursesense` in eu-west-2 |
 | `frontend/` | Next.js static site, hosted on AWS Amplify Gen 3 (`frontend/amplify.jsonc`; a push to `main` deploys) |
-| `data/` | Seed players and franchises (compiled from news reports, verify before use) |
+| `data/` | Seed players and franchises. Retained and traded squads, their prices (`squad_price`, in crore) and each team's remaining purse come from the official IPL auction teams page, as of 15 Dec 2026 |
 | `scripts/` | `seed.py`, `import_old_comments.py`, `phase.py`, `eval_labels.py` |
 
 ## Commands

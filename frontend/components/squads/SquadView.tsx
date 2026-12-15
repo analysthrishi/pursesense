@@ -3,6 +3,7 @@
 import { Fragment, useState } from "react";
 import Panel from "@/components/ui/Panel";
 import { useApi } from "@/lib/api";
+import { price } from "@/lib/format";
 import type { Squads } from "@/lib/types";
 
 export default function SquadView() {
@@ -24,8 +25,9 @@ export default function SquadView() {
   return (
     <>
       <p className="rounded-sharp border border-gold p-3 text-sm">
-        Pre-auction snapshot as of {asOf}. It is not updated during the auction, so it shows no
-        sales. Compiled from news reports; check official sources before relying on it.
+        Pre-auction snapshot as of {asOf}, from the official IPL auction teams page: retained and
+        traded players with their prices, and each team&apos;s remaining purse. It is not updated
+        during the auction, so it shows no sales.
       </p>
       <div className="grid grid-cols-3 gap-4">
         {cards.map(([label, value]) => (
@@ -64,13 +66,20 @@ export default function SquadView() {
                 {open === f.team_code && (
                   <tr className="border-t border-line bg-bg">
                     <td colSpan={4} className="p-3">
-                      <ul className="grid grid-cols-2 gap-x-6 gap-y-1 md:grid-cols-4">
-                        {data.players.filter((p) => p.team_code === f.team_code).map((p) => (
-                          <li key={p.player_id}>
-                            {p.name}
-                            {p.status === "Traded" && <span className="ml-2 text-xs text-gold">Traded in</span>}
-                          </li>
-                        ))}
+                      <ul className="grid grid-cols-1 gap-x-8 gap-y-1 sm:grid-cols-2 md:grid-cols-3">
+                        {data.players
+                          .filter((p) => p.team_code === f.team_code)
+                          .sort((a, b) => (b.squad_price ?? 0) - (a.squad_price ?? 0)
+                            || a.name.localeCompare(b.name))
+                          .map((p) => (
+                            <li key={p.player_id} className="flex items-baseline justify-between gap-3">
+                              <span>
+                                {p.name}
+                                {p.status === "Traded" && <span className="ml-2 text-xs text-gold">Traded in</span>}
+                              </span>
+                              <span className="shrink-0 text-muted">{price(p.squad_price)}</span>
+                            </li>
+                          ))}
                       </ul>
                     </td>
                   </tr>

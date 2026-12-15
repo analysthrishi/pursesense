@@ -2,1522 +2,1715 @@
  {
   "player_id": "sanju-samson",
   "name": "Sanju Samson",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [
    "s samson",
    "samson",
    "sanju"
   ],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 18.0
  },
  {
   "player_id": "ruturaj-gaikwad",
   "name": "Ruturaj Gaikwad",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "gaikwad",
    "rutu",
    "ruturaj"
   ],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 18.0
  },
  {
   "player_id": "ayush-mhatre",
   "name": "Ayush Mhatre",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "dewald-brevis",
   "name": "Dewald Brevis",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "brevis"
   ],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.2
  },
  {
   "player_id": "urvil-patel",
   "name": "Urvil Patel",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "kartik-sharma",
   "name": "Kartik Sharma",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 14.2
  },
  {
   "player_id": "sarfaraz-khan",
   "name": "Sarfaraz Khan",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "sarfaraz",
    "sarfarz"
   ],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.75
  },
  {
   "player_id": "anshul-kamboj",
   "name": "Anshul Kamboj",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 3.4
  },
  {
   "player_id": "gurjapneet-singh",
   "name": "Gurjapneet Singh",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.2
  },
  {
   "player_id": "mukesh-choudhary",
   "name": "Mukesh Choudhary",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "noor-ahmad",
   "name": "Noor Ahmad",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 10.0
  },
  {
   "player_id": "rahul-chahar",
   "name": "Rahul Chahar",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 5.2
  },
  {
   "player_id": "jamie-overton",
   "name": "Jamie Overton",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.5
  },
  {
   "player_id": "ramakrishna-ghosh",
   "name": "Ramakrishna Ghosh",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "shivam-dube",
   "name": "Shivam Dube",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 12.0
  },
  {
   "player_id": "shreyas-gopal",
   "name": "Shreyas Gopal",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "akeal-hosein",
   "name": "Akeal Hosein",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.0
  },
  {
   "player_id": "rohit-sharma",
   "name": "Rohit Sharma",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "rohit"
   ],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 16.3
  },
  {
   "player_id": "ryan-rickelton",
   "name": "Ryan Rickelton",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.0
  },
  {
   "player_id": "sherfane-rutherford",
   "name": "Sherfane Rutherford",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "rutherford"
   ],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.6
  },
  {
   "player_id": "suryakumar-yadav",
   "name": "Suryakumar Yadav",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "surya"
   ],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 16.35
  },
  {
   "player_id": "tilak-varma",
   "name": "Tilak Varma",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "tilak",
    "tilak verma"
   ],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 8.0
  },
  {
   "player_id": "quinton-de-kock",
   "name": "Quinton de Kock",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [
    "de kock"
   ],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.0
  },
  {
   "player_id": "ashwani-kumar",
   "name": "Ashwani Kumar",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "jasprit-bumrah",
   "name": "Jasprit Bumrah",
-  "role": "",
+  "role": "Bowler",
   "aliases": [
    "bumrah"
   ],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 18.0
  },
  {
   "player_id": "raghu-sharma",
   "name": "Raghu Sharma",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "shardul-thakur",
   "name": "Shardul Thakur",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.0
  },
  {
   "player_id": "corbin-bosch",
   "name": "Corbin Bosch",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.75
  },
  {
   "player_id": "mitchell-santner",
-  "name": "Mitchell Santner",
-  "role": "",
-  "aliases": [],
+  "name": "Mitch Santner",
+  "role": "All-Rounder",
+  "aliases": [
+   "mitchell santner"
+  ],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.0
  },
  {
   "player_id": "naman-dhir",
   "name": "Naman Dhir",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 5.25
  },
  {
   "player_id": "raj-bawa",
   "name": "Raj Bawa",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "will-jacks",
   "name": "Will Jacks",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "MI",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 5.25
  },
  {
   "player_id": "devdutt-padikkal",
   "name": "Devdutt Padikkal",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.0
  },
  {
   "player_id": "jitesh-sharma",
   "name": "Jitesh Sharma",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 11.0
  },
  {
   "player_id": "phil-salt",
   "name": "Phil Salt",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 11.5
  },
  {
   "player_id": "rajat-patidar",
   "name": "Rajat Patidar",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 11.0
  },
  {
   "player_id": "tim-david",
   "name": "Tim David",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 3.0
  },
  {
   "player_id": "virat-kohli",
   "name": "Virat Kohli",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "kohli",
    "virat"
   ],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 21.0
  },
  {
   "player_id": "jordan-cox",
   "name": "Jordan Cox",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "cox"
   ],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.75
  },
  {
   "player_id": "abhinandan-singh",
   "name": "Abhinandan Singh",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "bhuvneshwar-kumar",
   "name": "Bhuvneshwar Kumar",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 10.75
  },
  {
   "player_id": "josh-hazlewood",
   "name": "Josh Hazlewood",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 12.5
  },
  {
   "player_id": "nuwan-thushara",
   "name": "Nuwan Thushara",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.6
  },
  {
   "player_id": "rasikh-dar",
   "name": "Rasikh Dar",
-  "role": "",
+  "role": "Bowler",
   "aliases": [
    "Rasikh Salam",
    "rasik dar salam"
   ],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 6.0
  },
  {
   "player_id": "suyash-sharma",
   "name": "Suyash Sharma",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.6
  },
  {
   "player_id": "yash-dayal",
   "name": "Yash Dayal",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 5.0
  },
  {
   "player_id": "jacob-duffy",
   "name": "Jacob Duffy",
-  "role": "",
+  "role": "Bowler",
   "aliases": [
    "duffy"
   ],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.0
  },
  {
   "player_id": "vicky-ostwal",
   "name": "Vicky Ostwal",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "krunal-pandya",
   "name": "Krunal Pandya",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 5.75
  },
  {
   "player_id": "romario-shepherd",
   "name": "Romario Shepherd",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.5
  },
  {
   "player_id": "venkatesh-iyer",
   "name": "Venkatesh Iyer",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 7.0
  },
  {
   "player_id": "kanishk-chouhan",
   "name": "Kanishk Chouhan",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "RCB",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "angkrish-raghuvanshi",
   "name": "Angkrish Raghuvanshi",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "angakrish raghuvanshi",
    "raghuvanshi"
   ],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 3.0
  },
  {
   "player_id": "manish-pandey",
   "name": "Manish Pandey",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.75
  },
  {
   "player_id": "rinku-singh",
   "name": "Rinku Singh",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "rinku"
   ],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 13.0
  },
  {
   "player_id": "rovman-powell",
   "name": "Rovman Powell",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.5
  },
  {
   "player_id": "finn-allen",
   "name": "Finn Allen",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "f allen"
   ],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.0
  },
  {
   "player_id": "tim-seifert",
   "name": "Tim Seifert",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.5
  },
  {
   "player_id": "harshit-rana",
   "name": "Harshit Rana",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 4.0
  },
  {
   "player_id": "vaibhav-arora",
   "name": "Vaibhav Arora",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.8
  },
  {
   "player_id": "varun-chakaravarthy",
   "name": "Varun Chakaravarthy",
-  "role": "",
+  "role": "Bowler",
   "aliases": [
    "chakravarthy"
   ],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 12.0
  },
  {
   "player_id": "kartik-tyagi",
   "name": "Kartik Tyagi",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "prashant-solanki",
   "name": "Prashant Solanki",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "anukul-roy",
   "name": "Anukul Roy",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.4
  },
  {
   "player_id": "ramandeep-singh",
   "name": "Ramandeep Singh",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 4.0
  },
  {
   "player_id": "sunil-narine",
   "name": "Sunil Narine",
-  "role": "",
+  "role": "Bowler",
   "aliases": [
    "narine"
   ],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 12.0
  },
  {
   "player_id": "cameron-green",
   "name": "Cameron Green",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "cam green"
   ],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 25.2
  },
  {
   "player_id": "sarthak-ranjan",
   "name": "Sarthak Ranjan",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "KKR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "aniket-verma",
   "name": "Aniket Verma",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "heinrich-klaasen",
   "name": "Heinrich Klaasen",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [
    "klaasen",
    "klassen"
   ],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 23.0
  },
  {
   "player_id": "ishan-kishan",
   "name": "Ishan Kishan",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 11.25
  },
  {
   "player_id": "smaran-ravichandran",
-  "name": "Smaran Ravichandran",
-  "role": "",
-  "aliases": [],
+  "name": "Ravichandran Smaran",
+  "role": "Batter",
+  "aliases": [
+   "smaran ravichandran"
+  ],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "salil-arora",
   "name": "Salil Arora",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.5
  },
  {
   "player_id": "brydon-carse",
   "name": "Brydon Carse",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.0
  },
  {
   "player_id": "eshan-malinga",
   "name": "Eshan Malinga",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.2
  },
  {
   "player_id": "pat-cummins",
   "name": "Pat Cummins",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 18.0
  },
  {
   "player_id": "sakib-hussain",
   "name": "Sakib Hussain",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "praful-hinge",
   "name": "Praful Hinge",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "abhishek-sharma",
   "name": "Abhishek Sharma",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 14.0
  },
  {
   "player_id": "harsh-dubey",
   "name": "Harsh Dubey",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "nitish-kumar-reddy",
   "name": "Nitish Kumar Reddy",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [
    "nkr reddy"
   ],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 6.0
  },
  {
   "player_id": "shivang-kumar",
   "name": "Shivang Kumar",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "krains-fuletra",
   "name": "Krains Fuletra",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "dhruv-jurel",
   "name": "Dhruv Jurel",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 14.0
  },
  {
   "player_id": "lhuan-dre-pretorius",
   "name": "Lhuan-dre Pretorius",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "shubham-dubey",
   "name": "Shubham Dubey",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.8
  },
  {
   "player_id": "vaibhav-sooryavanshi",
   "name": "Vaibhav Sooryavanshi",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "sooryavanshi",
    "vaibhav suryavanshi"
   ],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.1
  },
  {
   "player_id": "aman-rao",
   "name": "Aman Rao",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "jofra-archer",
   "name": "Jofra Archer",
-  "role": "",
+  "role": "Bowler",
   "aliases": [
    "jofra"
   ],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 12.5
  },
  {
   "player_id": "nandre-burger",
   "name": "Nandre Burger",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 3.5
  },
  {
   "player_id": "sandeep-sharma",
   "name": "Sandeep Sharma",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 4.0
  },
  {
   "player_id": "ravi-bishnoi",
   "name": "Ravi Bishnoi",
-  "role": "",
+  "role": "Bowler",
   "aliases": [
    "bishnoi"
   ],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 7.2
  },
  {
   "player_id": "sushant-mishra",
   "name": "Sushant Mishra",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.9
  },
  {
   "player_id": "yash-raj-punja",
-  "name": "Yash Raj Punja",
-  "role": "",
-  "aliases": [],
+  "name": "Yash Punja",
+  "role": "Batter",
+  "aliases": [
+   "yash raj punja"
+  ],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "brijesh-sharma",
   "name": "Brijesh Sharma",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "donovan-ferreira",
   "name": "Donovan Ferreira",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.0
  },
  {
   "player_id": "ravindra-jadeja",
   "name": "Ravindra Jadeja",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [
    "jaddu",
    "jadeja"
   ],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 14.0
  },
  {
   "player_id": "riyan-parag",
   "name": "Riyan Parag",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "RR",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 14.0
  },
  {
   "player_id": "ashutosh-sharma",
   "name": "Ashutosh Sharma",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "DC",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 3.8
  },
  {
   "player_id": "kl-rahul",
   "name": "KL Rahul",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "DC",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 14.0
  },
  {
   "player_id": "sameer-rizvi",
   "name": "Sameer Rizvi",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "DC",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.95
  },
  {
   "player_id": "tristan-stubbs",
   "name": "Tristan Stubbs",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "DC",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 10.0
  },
  {
   "player_id": "david-miller",
   "name": "David Miller",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "DC",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.0
  },
  {
   "player_id": "prithvi-shaw",
   "name": "Prithvi Shaw",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "DC",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.75
  },
  {
   "player_id": "mukesh-kumar",
   "name": "Mukesh Kumar",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "DC",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 8.0
  },
  {
   "player_id": "tripurana-vijay",
   "name": "Tripurana Vijay",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "DC",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "auqib-nabi",
   "name": "Auqib Nabi",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "DC",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 8.4
  },
  {
   "player_id": "axar-patel",
   "name": "Axar Patel",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "DC",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 16.5
  },
  {
   "player_id": "madhav-tiwari",
   "name": "Madhav Tiwari",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "DC",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.4
  },
  {
   "player_id": "vipraj-nigam",
   "name": "Vipraj Nigam",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "DC",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.5
  },
  {
   "player_id": "harnoor-singh-pannu",
-  "name": "Harnoor Singh Pannu",
-  "role": "",
-  "aliases": [],
+  "name": "Harnoor Singh",
+  "role": "Batter",
+  "aliases": [
+   "harnoor singh pannu"
+  ],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "prabhsimran-singh",
   "name": "Prabhsimran Singh",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [
    "prabhsimran"
   ],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 4.0
  },
  {
   "player_id": "priyansh-arya",
   "name": "Priyansh Arya",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 3.8
  },
  {
   "player_id": "shashank-singh",
   "name": "Shashank Singh",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 5.5
  },
  {
   "player_id": "shreyas-iyer",
   "name": "Shreyas Iyer",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 26.75
  },
  {
   "player_id": "vishnu-vinod",
   "name": "Vishnu Vinod",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.95
  },
  {
   "player_id": "vyshak-vijaykumar",
-  "name": "Vyshak Vijaykumar",
-  "role": "",
-  "aliases": [],
+  "name": "Vijaykumar Vyshak",
+  "role": "Bowler",
+  "aliases": [
+   "vyshak vijaykumar"
+  ],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.8
  },
  {
   "player_id": "xavier-bartlett",
   "name": "Xavier Bartlett",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.8
  },
  {
   "player_id": "yash-thakur",
   "name": "Yash Thakur",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.6
  },
  {
   "player_id": "yuzvendra-chahal",
   "name": "Yuzvendra Chahal",
-  "role": "",
+  "role": "Bowler",
   "aliases": [
    "chahal"
   ],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 18.0
  },
  {
   "player_id": "ben-dwarshuis",
   "name": "Ben Dwarshuis",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 4.4
  },
  {
   "player_id": "azmatullah-omarzai",
   "name": "Azmatullah Omarzai",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.4
  },
  {
   "player_id": "harpreet-brar",
   "name": "Harpreet Brar",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.5
  },
  {
   "player_id": "marco-jansen",
   "name": "Marco Jansen",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [
    "jansen"
   ],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 7.0
  },
  {
   "player_id": "marcus-stoinis",
   "name": "Marcus Stoinis",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 11.0
  },
  {
   "player_id": "musheer-khan",
   "name": "Musheer Khan",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "suryansh-shedge",
   "name": "Suryansh Shedge",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
-  "team_code": "PBKS",
-  "status": "Retained"
+  "team_code": "GT",
+  "status": "Traded",
+  "squad_price": 1.0
  },
  {
   "player_id": "cooper-connolly",
   "name": "Cooper Connolly",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "connolly"
   ],
   "team_code": "PBKS",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 3.0
  },
  {
   "player_id": "anuj-rawat",
   "name": "Anuj Rawat",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "jos-buttler",
   "name": "Jos Buttler",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [
    "butler",
    "buttler"
   ],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 15.75
  },
  {
   "player_id": "kumar-kushagra",
   "name": "Kumar Kushagra",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.65
  },
  {
   "player_id": "sai-sudharsan",
   "name": "Sai Sudharsan",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [
    "sai sudarshan"
   ],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 8.5
  },
  {
   "player_id": "shubman-gill",
   "name": "Shubman Gill",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "gill"
   ],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 16.5
  },
  {
   "player_id": "tom-banton",
   "name": "Tom Banton",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.0
  },
  {
   "player_id": "gurnoor-brar",
   "name": "Gurnoor Brar",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
-  "team_code": "GT",
-  "status": "Retained"
+  "team_code": "PBKS",
+  "status": "Traded",
+  "squad_price": 1.3
  },
  {
   "player_id": "kagiso-rabada",
   "name": "Kagiso Rabada",
-  "role": "",
+  "role": "Bowler",
   "aliases": [
    "rabada"
   ],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 10.75
  },
  {
   "player_id": "mohammed-siraj",
   "name": "Mohammed Siraj",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 12.25
  },
  {
   "player_id": "arshad-khan",
   "name": "Arshad Khan",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 1.3
  },
  {
   "player_id": "prasidh-krishna",
   "name": "Prasidh Krishna",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 9.5
  },
  {
   "player_id": "r-sai-kishore",
-  "name": "R. Sai Kishore",
-  "role": "",
-  "aliases": [],
+  "name": "Sai Kishore",
+  "role": "Bowler",
+  "aliases": [
+   "r sai kishore"
+  ],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.0
  },
  {
   "player_id": "rashid-khan",
   "name": "Rashid Khan",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 18.0
  },
  {
   "player_id": "ashok-sharma",
   "name": "Ashok Sharma",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.9
  },
  {
   "player_id": "prithvi-raj-yarra",
   "name": "Prithvi Raj Yarra",
   "role": "",
   "aliases": [],
-  "team_code": "GT",
-  "status": "Retained"
+  "status": "In auction"
  },
  {
   "player_id": "glenn-phillips",
   "name": "Glenn Phillips",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.0
  },
  {
   "player_id": "jayant-yadav",
   "name": "Jayant Yadav",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.75
  },
  {
   "player_id": "manav-suthar",
   "name": "Manav Suthar",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "nishant-sindhu",
   "name": "Nishant Sindhu",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "rahul-tewatia",
   "name": "Rahul Tewatia",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 4.0
  },
  {
   "player_id": "washington-sundar",
   "name": "Washington Sundar",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 3.2
  },
  {
   "player_id": "jason-holder",
   "name": "Jason Holder",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "GT",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 7.0
  },
  {
   "player_id": "abdul-samad",
   "name": "Abdul Samad",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 4.2
  },
  {
   "player_id": "nicholas-pooran",
   "name": "Nicholas Pooran",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [
    "pooran"
   ],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 21.0
  },
  {
   "player_id": "mukul-choudhary",
   "name": "Mukul Choudhary",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.6
  },
  {
   "player_id": "akshat-raghuwanshi",
   "name": "Akshat Raghuwanshi",
-  "role": "",
+  "role": "Batter",
   "aliases": [],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.2
  },
  {
   "player_id": "josh-inglis",
   "name": "Josh Inglis",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [
    "inglis",
    "josh english",
    "josh inglish"
   ],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 8.6
  },
  {
   "player_id": "akash-singh",
   "name": "Akash Singh",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "arjun-tendulkar",
   "name": "Arjun Tendulkar",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "digvesh-rathi",
-  "name": "Digvesh Rathi",
-  "role": "",
-  "aliases": [],
+  "name": "Digvesh Singh Rathi",
+  "role": "Bowler",
+  "aliases": [
+   "digvesh rathi"
+  ],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "mayank-yadav",
   "name": "Mayank Yadav",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 11.0
  },
  {
   "player_id": "mohsin-khan",
   "name": "Mohsin Khan",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 4.0
  },
  {
   "player_id": "prince-yadav",
   "name": "Prince Yadav",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 0.3
  },
  {
   "player_id": "aiden-markram",
   "name": "Aiden Markram",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "markram"
   ],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 2.0
  },
  {
   "player_id": "ayush-badoni",
   "name": "Ayush Badoni",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "a badoni",
    "badoni"
   ],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 4.0
  },
  {
   "player_id": "mitchell-marsh",
-  "name": "Mitchell Marsh",
-  "role": "",
+  "name": "Mitch Marsh",
+  "role": "Batter",
   "aliases": [
-   "marsh"
+   "marsh",
+   "mitchell marsh"
   ],
   "team_code": "LSG",
-  "status": "Retained"
+  "status": "Retained",
+  "squad_price": 3.4
  },
  {
   "player_id": "liam-livingstone",
   "name": "Liam Livingstone",
-  "role": "",
+  "role": "Batter",
   "aliases": [
    "livingstone"
   ],
   "team_code": "CSK",
-  "status": "Traded"
+  "status": "Traded",
+  "squad_price": 6.0
  },
  {
   "player_id": "jack-edwards",
   "name": "Jack Edwards",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "CSK",
-  "status": "Traded"
+  "status": "Traded",
+  "squad_price": 3.0
  },
  {
   "player_id": "arshdeep-singh",
   "name": "Arshdeep Singh",
-  "role": "",
+  "role": "Bowler",
   "aliases": [
    "arshdeep"
   ],
   "team_code": "MI",
-  "status": "Traded"
+  "status": "Traded",
+  "squad_price": 18.0
  },
  {
   "player_id": "khaleel-ahmed",
   "name": "Khaleel Ahmed",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Traded"
+  "status": "Traded",
+  "squad_price": 4.8
  },
  {
   "player_id": "nathan-ellis",
   "name": "Nathan Ellis",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "SRH",
-  "status": "Traded"
+  "status": "Traded",
+  "squad_price": 2.0
  },
  {
   "player_id": "mohammed-shami",
-  "name": "Mohammed Shami",
-  "role": "",
+  "name": "Mohammad Shami",
+  "role": "Bowler",
   "aliases": [
-   "shami"
+   "shami",
+   "mohammed shami"
   ],
   "team_code": "RR",
-  "status": "Traded"
+  "status": "Traded",
+  "squad_price": 8.0
  },
  {
   "player_id": "m-siddharth",
-  "name": "M. Siddharth",
-  "role": "",
-  "aliases": [],
+  "name": "Manimaran Siddharth",
+  "role": "Bowler",
+  "aliases": [
+   "m siddharth"
+  ],
   "team_code": "RR",
-  "status": "Traded"
+  "status": "Traded",
+  "squad_price": 0.75
  },
  {
   "player_id": "rishabh-pant",
   "name": "Rishabh Pant",
-  "role": "",
+  "role": "Wicketkeeper",
   "aliases": [
    "pant"
   ],
   "team_code": "DC",
-  "status": "Traded"
+  "status": "Traded",
+  "squad_price": 15.0
  },
  {
   "player_id": "zeeshan-ansari",
   "name": "Zeeshan Ansari",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "DC",
-  "status": "Traded"
+  "status": "Traded",
+  "squad_price": 0.4
  },
  {
   "player_id": "hardik-pandya",
   "name": "Hardik Pandya",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [
    "hardik"
   ],
   "team_code": "PBKS",
-  "status": "Traded"
+  "status": "Traded",
+  "squad_price": 18.0
  },
  {
   "player_id": "harshal-patel",
   "name": "Harshal Patel",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "GT",
-  "status": "Traded"
+  "status": "Traded",
+  "squad_price": 4.0
  },
  {
   "player_id": "kuldeep-yadav",
   "name": "Kuldeep Yadav",
-  "role": "",
+  "role": "Bowler",
   "aliases": [],
   "team_code": "LSG",
-  "status": "Traded"
+  "status": "Traded",
+  "squad_price": 13.25
  },
  {
   "player_id": "sam-curran",
   "name": "Sam Curran",
-  "role": "",
+  "role": "All-Rounder",
   "aliases": [],
   "team_code": "LSG",
-  "status": "Traded"
+  "status": "Traded",
+  "squad_price": 2.4
  },
  {
   "player_id": "bevon-jacobs",
@@ -4376,5 +4569,92 @@
   "status": "In auction",
   "base_price": 0.3,
   "country": "India"
+ },
+ {
+  "player_id": "kyle-jamieson",
+  "name": "Kyle Jamieson",
+  "role": "Bowler",
+  "aliases": [
+   "jamieson"
+  ],
+  "team_code": "DC",
+  "status": "Retained",
+  "squad_price": 2.0
+ },
+ {
+  "player_id": "lungi-ngidi",
+  "name": "Lungi Ngidi",
+  "role": "Bowler",
+  "aliases": [
+   "ngidi"
+  ],
+  "team_code": "DC",
+  "status": "Retained",
+  "squad_price": 2.0
+ },
+ {
+  "player_id": "saurabh-dubey",
+  "name": "Saurabh Dubey",
+  "role": "Bowler",
+  "aliases": [],
+  "team_code": "KKR",
+  "status": "Retained",
+  "squad_price": 0.3
+ },
+ {
+  "player_id": "shahbaz-ahmed",
+  "name": "Shahbaz Ahmed",
+  "role": "All-Rounder",
+  "aliases": [
+   "shahbaz"
+  ],
+  "team_code": "LSG",
+  "status": "Retained",
+  "squad_price": 2.4
+ },
+ {
+  "player_id": "arshin-kulkarni",
+  "name": "Arshin Kulkarni",
+  "role": "Batter",
+  "aliases": [
+   "arshin"
+  ],
+  "team_code": "LSG",
+  "status": "Retained",
+  "squad_price": 0.3
+ },
+ {
+  "player_id": "yashasvi-jaiswal",
+  "name": "Yashasvi Jaiswal",
+  "role": "Batter",
+  "aliases": [
+   "jaiswal",
+   "yashasvi"
+  ],
+  "team_code": "RR",
+  "status": "Retained",
+  "squad_price": 18.0
+ },
+ {
+  "player_id": "dasun-shanaka",
+  "name": "Dasun Shanaka",
+  "role": "Batter",
+  "aliases": [
+   "shanaka"
+  ],
+  "team_code": "RR",
+  "status": "Retained",
+  "squad_price": 2.0
+ },
+ {
+  "player_id": "thangarasu-natarajan",
+  "name": "Thangarasu Natarajan",
+  "role": "Bowler",
+  "aliases": [
+   "natarajan"
+  ],
+  "team_code": "SRH",
+  "status": "Traded",
+  "squad_price": 5.0
  }
 ]

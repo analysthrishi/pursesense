@@ -42,10 +42,11 @@ def squads():
     franchises = sorted(db.scan_all(config.FRANCHISES_TABLE), key=lambda f: f["team_code"])
     players = [p for p in db.scan_all(config.PLAYERS_TABLE) if p.get("team_code")]
     fields = ("player_id", "name", "role", "team_code", "status")
+    rows = ({**{k: p.get(k, "") for k in fields}, "squad_price": p.get("squad_price")}
+            for p in players)  # squad_price: crore, as listed on the official teams page
     return reply(200, {
         "franchises": franchises,
-        "players": sorted(({k: p.get(k, "") for k in fields} for p in players),
-                          key=lambda p: (p["team_code"], p["name"])),
+        "players": sorted(rows, key=lambda p: (p["team_code"], p["name"])),
     }, 300)
 
 

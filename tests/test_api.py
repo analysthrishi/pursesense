@@ -24,6 +24,26 @@ def pytest_fail():
     raise AssertionError("table should not be read")
 
 
+def test_squads_lists_only_squad_players_with_their_price(monkeypatch):
+    from decimal import Decimal
+
+    tables = {
+        "pursesense-franchises": [{"team_code": "MI", "name": "Mumbai Indians",
+                                   "remaining_purse": Decimal("30.25")}],
+        "pursesense-players": [
+            {"player_id": "a", "name": "Jasprit Bumrah", "team_code": "MI",
+             "status": "Retained", "role": "Bowler", "squad_price": Decimal("18")},
+            {"player_id": "b", "name": "Still In Auction", "status": "In auction"},
+        ],
+    }
+    monkeypatch.setattr(db, "scan_all", lambda table: iter(tables[table]))
+    status, body = call("GET /squads")
+    assert status == 200
+    assert [p["name"] for p in body["players"]] == ["Jasprit Bumrah"]
+    assert body["players"][0]["squad_price"] == 18
+    assert body["franchises"][0]["remaining_purse"] == 30.25
+
+
 def test_dashboard_serves_the_stored_view(monkeypatch, players):
     payload = build_views([], players)["ALL"]
     payload.update(updated_at="now", window={})

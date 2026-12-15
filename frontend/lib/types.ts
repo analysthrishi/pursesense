@@ -51,10 +51,13 @@ export interface Squads {
   franchises: {
     team_code: string;
     name: string;
+    total_purse: number;
     remaining_purse: number;
     slots_left: number;
     retained_count: number;
     as_of: string;
   }[];
-  players: { player_id: string; name: string; team_code: string; status: string }[];
+  players: {
+    player_id: string; name: string; team_code: string; status: string; squad_price: number | null;
+  }[];
 }
