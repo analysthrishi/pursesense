@@ -19,6 +19,10 @@ TONES = [POSITIVE, NEUTRAL, NEGATIVE]
 WORTH_IT, OVERHYPED, NO_TAG = "WORTH_IT", "OVERHYPED", "NONE"
 NO_PLAYER = "NONE"
 
+# Player.status: in a squad before the auction, or the auction result so far
+IN_AUCTION, SOLD, UNSOLD = "In auction", "Sold", "Unsold"
+SQUAD_STATUSES = {"Retained", "Traded"}
+
 IST = timedelta(hours=5, minutes=30)
 ISO = "%Y-%m-%dT%H:%M:%SZ"
 

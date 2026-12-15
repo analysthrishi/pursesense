@@ -10,7 +10,7 @@ export const day = (value: string | number) =>
 
 export const dayClock = (value: string | number) => `${day(value)} ${clock(value)} IST`;
 
-export const price = (crore: number | null) =>
-  crore === null ? "Not listed" : crore >= 1 ? `Rs ${crore} cr` : `Rs ${Math.round(crore * 100)} lakh`;
+export const price = (crore: number | null | undefined) =>
+  crore == null ? "Not listed" : crore >= 1 ? `Rs ${crore} cr` : `Rs ${Math.round(crore * 100)} lakh`;
 
 export const compact = (n: number) => n.toLocaleString("en-IN");

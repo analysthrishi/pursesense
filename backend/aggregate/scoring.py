@@ -2,6 +2,8 @@
 
 # fewer Worth It + Overhyped comments than this is not enough to plot a player
 MIN_VALUE_SIGNAL = 5
+# an unsold player is plotted only when this many comments name him (start value)
+MIN_UNSOLD_MENTIONS = 10
 
 
 def raw_buzz(mentions, likes, replies):
@@ -18,8 +20,14 @@ def value_approval_pct(worth_it, overhyped):
     return round(worth_it / judged * 100, 1) if judged else None
 
 
-def quadrant(buzz, value_pct, judged):
-    """50 counts as high on both axes."""
+def quadrant(buzz, value_pct, judged, unsold_mentions=None):
+    """50 counts as high on both axes.
+
+    Pass unsold_mentions for a player nobody bought: he has no price to judge, so he
+    is "unsold" once enough people mention him and "low_signal" before that.
+    """
+    if unsold_mentions is not None:
+        return "unsold" if unsold_mentions >= MIN_UNSOLD_MENTIONS else "low_signal"
     if value_pct is None or judged < MIN_VALUE_SIGNAL:
         return "low_signal"
     if value_pct >= 50:

@@ -1,12 +1,14 @@
 export type Quadrant =
-  | "consensus_star" | "overhyped" | "hidden_gem" | "low_priority" | "low_signal";
+  | "consensus_star" | "overhyped" | "hidden_gem" | "low_priority" | "low_signal" | "unsold";
 
 export interface Player {
   player_id: string;
   name: string;
   team_code: string;
+  // "In auction" (no result yet), "Sold" or "Unsold"
   status: string;
   base_price: number | null;
+  sold_price: number | null;
   buzz_score: number;
   value_approval_pct: number | null;
   value_comments: number;

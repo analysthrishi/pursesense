@@ -9,7 +9,7 @@ Live YouTube fan consensus on IPL 2027 auction targets. The product rules are in
 | `template.yaml` | AWS SAM stack `pursesense` in eu-west-2 |
 | `frontend/` | Next.js static site, hosted on AWS Amplify Gen 3 (`frontend/amplify.jsonc`; a push to `main` deploys) |
 | `data/` | Seed players and franchises. Retained and traded squads, their prices (`squad_price`, in crore) and each team's remaining purse come from the official IPL auction teams page, as of 15 Dec 2026 |
-| `scripts/` | `seed.py`, `import_old_comments.py`, `phase.py`, `eval_labels.py` |
+| `scripts/` | `seed.py`, `import_old_comments.py`, `phase.py`, `outcome.py`, `eval_labels.py` |
 
 ## Commands
 ```bash
@@ -18,6 +18,8 @@ sam build && sam deploy                # backend (see parameters below)
 python scripts/seed.py                 # load players and franchises
 python scripts/import_old_comments.py  # rehearsal data from the earlier collector
 python scripts/phase.py Marquee        # record that an auction phase has started
+python scripts/outcome.py sold "Cameron Green" KKR 25.2   # record a sale (price in crore); updates purse and squad
+python scripts/outcome.py unsold "Bevon Jacobs"           # record an unsold player (a later sold call overrides it)
 cd frontend && npm ci && npm run build # static site in frontend/out
 ```
 

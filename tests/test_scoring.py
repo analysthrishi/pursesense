@@ -28,11 +28,51 @@ def test_quadrants_count_fifty_as_high():
 
 
 def test_team_filter_does_not_rescale_buzz(players):
-    rows = [row("a", likes=45), row("b", "rohit-sharma", teams=["MI"])]
+    rows = [row("a", likes=45), row("b", "nitish-rana", teams=["MI"])]
     views = build_views(rows, players)
     mi = views["MI"]["tones"]["all"]["players"]
-    assert [p["name"] for p in mi] == ["Rohit Sharma"]
+    assert [p["name"] for p in mi] == ["Nitish Rana"]
     assert mi[0]["buzz_score"] == 10.0
+
+
+def test_squad_players_are_not_scored_and_do_not_set_the_buzz_scale(players):
+    # Rohit Sharma is Retained: not up for auction, so no point, no card, no scale
+    rows = [row("a"), row("b", "rohit-sharma", likes=1000, tag="WORTH_IT")]
+    view = build_views(rows, players)[ALL]
+    everyone = view["tones"]["all"]
+    assert [p["name"] for p in everyone["players"]] == ["Cameron Green"]
+    assert everyone["players"][0]["buzz_score"] == 100
+    assert everyone["kpis"]["worth_it"]["count"] == 0
+    # the comments themselves still count and still show as evidence
+    assert everyone["comment_count"] == 2
+    assert [c["comment_id"] for c in everyone["top_liked"]] == ["b", "a"]
+    assert view["timeline"][0]["comment_volume"] == 2
+
+
+def test_unsold_player_has_no_value_and_needs_enough_mentions(players):
+    unsold = {**players, "cameron-green": {**players["cameron-green"], "status": "Unsold"}}
+    # tags on an unsold player's comments say nothing about a price, so they are ignored
+    rows = [row(f"u{i}", tag="WORTH_IT") for i in range(12)]
+    green = build_views(rows, unsold)[ALL]["tones"]["all"]["players"][0]
+    assert green["quadrant"] == "unsold" and green["status"] == "Unsold"
+    assert green["value_approval_pct"] is None and green["value_comments"] == 0
+    few = build_views(rows[:9], unsold)[ALL]["tones"]["all"]["players"][0]
+    assert few["quadrant"] == "low_signal"
+
+
+def test_a_sold_players_price_judgements_start_at_the_sale(players):
+    sold = {**players, "cameron-green": {
+        **players["cameron-green"], "status": "Sold", "team_code": "KKR",
+        "sold_price": 25.2, "outcome_at": "2026-12-16T06:00:00Z"}}
+    before = [row(f"b{i}", tag="WORTH_IT", at="2026-12-16T05:00:00Z") for i in range(5)]
+    after = [row(f"a{i}", tag="OVERHYPED", at="2026-12-16T06:00:00Z") for i in range(5)]
+    green = build_views(before + after, sold)[ALL]["tones"]["all"]["players"][0]
+    assert green["mention_count"] == 10          # buzz still counts every mention
+    assert green["value_comments"] == 5 and green["value_approval_pct"] == 0
+    assert green["quadrant"] == "overhyped" and green["sold_price"] == 25.2
+    # until five judgements arrive after the sale, he is low signal
+    thin = build_views(before + after[:2], sold)[ALL]["tones"]["all"]["players"][0]
+    assert thin["quadrant"] == "low_signal"
 
 
 def test_tone_filter_changes_buzz_but_not_value(players):

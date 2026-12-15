@@ -2,8 +2,9 @@
 
 from collections import defaultdict
 
-from common.models import (NEGATIVE, NEUTRAL, NO_PLAYER, OVERHYPED, POSITIVE, TEAMS,
-                           TONES, WORTH_IT, parse_iso, to_iso)
+from common.models import (NEGATIVE, NEUTRAL, NO_PLAYER, OVERHYPED, POSITIVE, SOLD,
+                           SQUAD_STATUSES, TEAMS, TONES, UNSOLD, WORTH_IT, parse_iso,
+                           to_iso)
 
 from .phases import phase_at
 from .scoring import buzz_score, quadrant, raw_buzz, value_approval_pct
@@ -49,15 +50,35 @@ def _totals(rows):
     return totals
 
 
+def in_contest(rows, players):
+    """Drop rows about players already in a squad: they are not up for auction."""
+    return [r for r in rows if players.get(r["player_id"], {}).get("status") not in SQUAD_STATUSES]
+
+
+def judged_rows(rows, players):
+    """Rows that count as price judgements.
+
+    Before a player is sold, "worth it" is a prediction, not a verdict on the price,
+    so a sold player's judgements start at the sale time. Timestamps share one ISO
+    format, so comparing the strings compares the times.
+    """
+    def counts(r):
+        player = players.get(r["player_id"], {})
+        sold_at = player.get("outcome_at") if player.get("status") == SOLD else None
+        return not sold_at or r["timestamp"] >= sold_at
+    return [r for r in rows if counts(r)]
+
+
 def player_metrics(rows, buzz_rows, players, max_raw):
     """rows: every tone (for value). buzz_rows: the tone-filtered rows."""
-    value, buzz = _totals(rows), _totals(buzz_rows)
+    value, buzz = _totals(judged_rows(rows, players)), _totals(buzz_rows)
     out = []
     for player_id, (mentions, likes, replies, _, _) in buzz.items():
         player = players.get(player_id)
-        if not player:
+        if not player or player.get("status") in SQUAD_STATUSES:
             continue
-        worth, over = value[player_id][3], value[player_id][4]
+        unsold = player.get("status") == UNSOLD
+        worth, over = (0, 0) if unsold else (value[player_id][3], value[player_id][4])
         score = buzz_score(raw_buzz(mentions, likes, replies), max_raw)
         pct = value_approval_pct(worth, over)
         out.append({
@@ -67,11 +88,12 @@ def player_metrics(rows, buzz_rows, players, max_raw):
             "team_code": player.get("team_code", ""),
             "status": player.get("status", ""),
             "base_price": float(player["base_price"]) if player.get("base_price") else None,
+            "sold_price": float(player["sold_price"]) if player.get("sold_price") else None,
             "buzz_score": score,
             "value_approval_pct": pct,
             "value_comments": worth + over,
             "mention_count": mentions,
-            "quadrant": quadrant(score, pct, worth + over),
+            "quadrant": quadrant(score, pct, worth + over, mentions if unsold else None),
         })
     return sorted(out, key=lambda p: (-p["buzz_score"], p["name"]))
 
@@ -143,7 +165,8 @@ def build_views(rows, players, started=None):
     """
     by_tone = {"all": rows, **{t.lower(): [r for r in rows if r["tone"] == t] for t in TONES}}
     max_raw = {
-        tone: max((raw_buzz(t[0], t[1], t[2]) for t in _totals(tone_rows).values()), default=0)
+        tone: max((raw_buzz(t[0], t[1], t[2])
+                   for t in _totals(in_contest(tone_rows, players)).values()), default=0)
         for tone, tone_rows in by_tone.items()
     }
     views = {}

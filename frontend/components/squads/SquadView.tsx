@@ -25,9 +25,9 @@ export default function SquadView() {
   return (
     <>
       <p className="rounded-sharp border border-gold p-3 text-sm">
-        Pre-auction snapshot as of {asOf}, from the official IPL auction teams page: retained and
-        traded players with their prices, and each team&apos;s remaining purse. It is not updated
-        during the auction, so it shows no sales.
+        Starts from the official IPL auction teams page as of {asOf}: retained and traded players
+        with their prices, and each team&apos;s remaining purse. Auction sales are added by hand
+        as they are confirmed, so this can trail the live auction by a few minutes.
       </p>
       <div className="grid grid-cols-3 gap-4">
         {cards.map(([label, value]) => (
@@ -76,6 +76,7 @@ export default function SquadView() {
                               <span>
                                 {p.name}
                                 {p.status === "Traded" && <span className="ml-2 text-xs text-gold">Traded in</span>}
+                                {p.status === "Sold" && <span className="ml-2 text-xs text-gold">Bought at auction</span>}
                               </span>
                               <span className="shrink-0 text-muted">{price(p.squad_price)}</span>
                             </li>
